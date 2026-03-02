@@ -1,0 +1,125 @@
+{
+  "title": "Your Availability",
+  "description": "Share your availability to offer your services and contracts.",
+  "generalAvailability": {
+    "title": "General Availability",
+    "description": "Share your general availability for your\nactivities."
+  },
+  "modalityAvailability": {
+    "title": "Availability by Modality",
+    "description": "Select the specific days when you will be available to offer your services."
+  },
+  "timezone": {
+    "label": "Set your timezone",
+    "loading": "Loading timezones...",
+    "error": "Error loading timezones",
+    "searchPlaceholder": "Search timezone..."
+  },
+  "days": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+  "timeLabels": {
+    "from": "From",
+    "to": "To",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "night": "Night",
+    "allDay": "All day"
+  },
+  "messages": {
+    "loadingAvailability": "Loading availability...",
+    "errorLoading": "Error loading availability",
+    "savingAvailability": "Saving availability...",
+    "successSave": "Availability saved successfully",
+    "errorSave": "Error saving availability",
+    "firstTimeSetup": "Welcome! Set up your availability",
+    "firstTimeDescription": "It looks like this is your first time setting up your availability. Start by selecting the days and hours when you will be available to offer your services."
+  },
+  "actions": {
+    "addTimeSlot": "Add time slot",
+    "removeTimeSlot": "Remove time slot",
+    "addTimeSlotTitle": "Add schedule",
+    "clear": "Clear",
+    "copy": "Copy",
+    "copyTo": "Copy to:",
+    "mondayToFriday": "Monday to Friday"
+  },
+  "validation": {
+    "summary": "Availability Summary",
+    "activeDays": "active days",
+    "weeklyHours": "weekly hours",
+    "validSchedule": "Valid schedule",
+    "reviewErrors": "Review validation errors",
+    "errorsInSchedule_one": "{{count}} error in your schedule",
+    "errorsInSchedule_other": "{{count}} errors in your schedule"
+  },
+  "specificDates": {
+    "title": "Specific Availability",
+    "description": "Select specific days when you will be available. Navigate between months using the arrows and toggle between on-site and virtual modalities.",
+    "daysSelected_one": "{{count}} day selected",
+    "daysSelected_other": "{{count}} days selected",
+    "daysSaved": "saved",
+    "selectDaysTitle": "Select your available days"
+  },
+  "monthlyAvailability": {
+    "title": "Monthly Availability",
+    "description": "You can define the availability of calendar days when you will be available for your services, contracts, events, and more.",
+    "service": "Service",
+    "availability": "Availability",
+    "location": "Location",
+    "serviceType": "Service type",
+    "availableDates": "Available dates",
+    "locate": "Locate",
+    "defineDates": "Define dates",
+    "types": {
+      "virtual": "Virtual",
+      "onSite": "On-site",
+      "both": "Both"
+    }
+  },
+  "calendar": {
+    "weekDays": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "modality": {
+      "onSite": "On-site",
+      "virtual": "Virtual"
+    },
+    "daysSelected_one": "{{count}} day selected",
+    "daysSelected_other": "{{count}} days selected",
+    "quickActions": {
+      "weekdays": "Weekdays",
+      "weekends": "Weekends",
+      "selectAll": "Select all",
+      "clear": "Clear"
+    },
+    "navigation": {
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month",
+      "goToToday": "Go to today"
+    },
+    "footer": {
+      "useArrows": "Use arrows to navigate between months",
+      "onlyDaysOf": "Only days of {{month}} available",
+      "pastDaysDisabled": "Past days are disabled",
+      "dragHint": "💡 Hold click and drag to select multiple days, or use Shift+Click for ranges"
+    },
+    "legend": {
+      "new": "New",
+      "saved": "Saved",
+      "bothModalities": "Both modalities"
+    }
+  }
+}

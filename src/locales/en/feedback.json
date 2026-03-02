@@ -1,0 +1,72 @@
+{
+  "progress": "Step {{current}} of {{total}}",
+  "steps": {
+    "overall_rating": "Rating",
+    "comment": "Comment",
+    "operational": "Service",
+    "audience": "Audience",
+    "incidents": "Incidents",
+    "recommendation": "Recommend"
+  },
+  "buttons": {
+    "continue": "Continue",
+    "back": "Back",
+    "skip": "Skip",
+    "finish": "Submit Evaluation",
+    "sending": "Sending..."
+  },
+  "overall": {
+    "title": "Rate {{name}}",
+    "subtitle": "Your feedback helps us improve the experience and recommend the best talent for future events.",
+    "question": "How was your overall experience with {{provider}}?",
+    "helper": "1 = Very bad · 5 = Excellent"
+  },
+  "comment": {
+    "title": "Tell us more",
+    "subtitle": "Share details about your experience (optional but recommended)",
+    "label": "Tell us about your experience",
+    "placeholder": "What was the best part of the service? Was there anything that could be improved?",
+    "hint": "This comment may be shown publicly (moderated)"
+  },
+  "operational": {
+    "title": "Service Evaluation",
+    "subtitle": "Rate key aspects of the service received",
+    "hint": "This evaluation is confidential and helps us improve",
+    "items": {
+      "service_as_agreed": "The service offered was as agreed",
+      "on_time": "Arrived on time to the event",
+      "musical_quality": "Musical quality was adequate",
+      "professional_attitude": "Professional attitude",
+      "equipment_handling": "Proper instrument/equipment handling"
+    }
+  },
+  "audience": {
+    "title": "Audience Satisfaction",
+    "subtitle": "Help us understand how attendees reacted",
+    "question": "How did the attendees react?",
+    "reactions": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "neutral": "Neutral",
+      "bad": "Bad"
+    }
+  },
+  "incidents": {
+    "title": "Incidents",
+    "subtitle": "Let us know if there was any relevant issue",
+    "question": "Was there any relevant issue?",
+    "describe_label": "Briefly describe the incident",
+    "describe_placeholder": "Delay, lineup change, technical issues, attitude, etc."
+  },
+  "recommendation": {
+    "title": "Future Recommendation",
+    "subtitle": "Your opinion helps improve our recommendation system",
+    "question": "Would you hire {{provider}} again?",
+    "options": {
+      "yes": "Yes",
+      "maybe": "Maybe",
+      "no": "No"
+    },
+    "helper": "This feedback is confidential and helps us improve the quality of the platform."
+  }
+}

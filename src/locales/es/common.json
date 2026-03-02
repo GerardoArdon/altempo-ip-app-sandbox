@@ -1,0 +1,668 @@
+{
+  "buttons": {
+    "copied": "¡Copiado!",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "add": "Agregar",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "submit": "Enviar",
+    "continue": "Continuar",
+    "nextStep": "Siguiente paso",
+    "back": "Volver",
+    "next": "Siguiente",
+    "finish": "Finalizar",
+    "retry": "Reintentar",
+    "saveChanges": "Guardar cambios",
+    "saveAvailability": "Guardar Disponibilidad",
+    "hire": "Contratar",
+    "hired": "Contratado",
+    "reviewProposal": "Revisar propuesta",
+    "download": "Descargar",
+    "acceptProposal": "Aceptar propuesta",
+    "viewCheckin": "Ver Checklist",
+    "viewProfile": "Ver perfil",
+    "acceptProposalWithAmount": "Aprobar propuesta por ${{amount}}",
+    "rejectProposal": "Rechazar propuesta",
+    "confirmHiring": "Confirmar",
+    "rejectHiring": "Rechazar",
+    "markComplete": "Completar"
+  },
+  "actions": {
+    "loading": "Cargando...",
+    "saving": "Guardando...",
+    "updating": "Actualizando...",
+    "deleting": "Eliminando...",
+    "processing": "Procesando..."
+  },
+  "labels": {
+    "musicianConfirmed": "Músico confirmado"
+  },
+  "status": {
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "pending": "Pendiente",
+    "approved": "Aprobado",
+    "rejected": "Rechazado",
+    "draft": "Borrador",
+    "completed": "Completado",
+    "inProgress": "En proceso"
+  },
+  "music": {
+    "noMoreResults": "No hay más músicos para mostrar",
+    "emptyMusiciansTitle": "No se encontraron músicos",
+    "emptyMusiciansDescription": "Intenta ajustar los filtros o busca con otros criterios."
+  },
+  "common": {
+    "or": "o",
+    "and": "y",
+    "optional": "Opcional",
+    "required": "Requerido",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "all": "Todos",
+    "none": "Ninguno",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "errors": {
+    "generic": "Ha ocurrido un error",
+    "networkError": "Error de conexión",
+    "unauthorized": "No autorizado",
+    "notFound": "No encontrado",
+    "serverError": "Error del servidor"
+  },
+  "validation": {
+    "required": "Este campo es requerido",
+    "email": "Ingresa un correo electrónico válido",
+    "minLength": "Debe tener al menos {{count}} caracteres",
+    "maxLength": "No puede tener más de {{count}} caracteres",
+    "numeric": "Debe ser un número",
+    "url": "Debe ser una URL válida"
+  },
+  "copyright": "Todos los derechos reservados",
+  "dashboard": {
+    "musician": {
+      "stepProgress": {
+        "title": "Siguientes pasos",
+        "description": "Para ofrecer servicios como músico en Altempo",
+        "profileComplete": "¡Perfil completo!",
+        "stepInProgress": "Paso {{current}} de {{total}} en progreso"
+      },
+      "errors": {
+        "stepNotAvailable": "Paso no disponible",
+        "completeRequiredSteps": "Debes completar los siguientes pasos primero: {{steps}}"
+      },
+      "availability": {
+        "toggleDescription": "Activa o desactiva tu perfil para participar en nuevos proyectos."
+      },
+      "welcome": {
+        "title": "Hola, {{name}}",
+        "description": "Te damos la bienvenida a Altempo. Desde aquí puedes gestionar tus eventos y servicios musicales, y dar seguimiento a cada proyecto desde un solo lugar. Completa la información pendiente para avanzar con tus solicitudes y dar seguimiento a cada proyecto."
+      },
+      "stats": {
+        "finishedEvents": "Eventos realizados",
+        "nextEvent": "Siguiente evento",
+        "lastMonthIncome": "Ingresos del mes pasado",
+        "activeServices": "Servicios activos",
+        "noEvents": "Sin eventos"
+      },
+      "projectTypes": {
+        "INDIVIDUAL": "Individual",
+        "GROUP": "Grupo"
+      },
+      "navigation": {
+        "previousCard": "Tarjeta anterior",
+        "nextCard": "Siguiente tarjeta",
+        "goToSlide": "Ir a la diapositiva {{number}}"
+      }
+    }
+  },
+  "profile": {
+    "loading": "Cargando perfil…",
+    "loadingMusician": "Cargando perfil del músico",
+    "loadingMessage": "Obteniendo información del perfil, por favor espera...",
+    "hireConfirmTitle": "Confirmar contratación",
+    "hireConfirmDescription": "¿Estás seguro de contratar a {{name}}, por un costo de ${{amount}}?",
+    "error": {
+      "title": "Error al cargar perfil",
+      "retry": "Intentar de nuevo"
+    },
+    "notFound": {
+      "title": "Perfil no encontrado",
+      "message": "No se pudo encontrar el perfil del músico solicitado. Es posible que el enlace sea incorrecto o que el perfil haya sido eliminado.",
+      "goBack": "Volver atrás"
+    },
+    "stats": {
+      "finishedEvents": "Eventos realizados",
+      "activeServices": "Servicios activos",
+      "yearsExperience": "Años de Exp."
+    },
+    "actions": {
+      "editProfile": "Editar perfil",
+      "viewAllServices": "Ver Todos los Servicios",
+      "close": "Cerrar"
+    },
+    "sections": {
+      "aboutMe": "Acerca de mí",
+      "musicGenres": "Géneros musicales",
+      "experience": "Experiencia",
+      "gallery": "Galería",
+      "instruments": "Instrumentos",
+      "languages": "Idiomas",
+      "myMainServices": "Mis Servicios Principales",
+      "mainServices": "Servicios Principales"
+    },
+    "empty": {
+      "noGenres": "No se han especificado géneros musicales",
+      "noInstruments": "No se han especificado instrumentos",
+      "noLanguages": "No se han especificado idiomas",
+      "noServices": "No hay servicios registrados",
+      "noServicesAvailable": "No hay servicios disponibles",
+      "loadingServices": "Cargando servicios..."
+    },
+    "discography": {
+      "songs": {
+        "title": "Canciones",
+        "loading": "Cargando canciones...",
+        "empty": "No hay canciones disponibles"
+      },
+      "albums": {
+        "title": "Álbumes",
+        "loading": "Cargando álbumes...",
+        "empty": "No hay álbumes disponibles",
+        "label": "Álbum"
+      },
+      "eps": {
+        "title": "EPs",
+        "loading": "Cargando EPs...",
+        "empty": "No hay EPs disponibles",
+        "label": "EP"
+      },
+      "videos": {
+        "title": "Videos",
+        "loading": "Cargando videos...",
+        "empty": "No hay videos disponibles",
+        "playing": "Reproduciendo video"
+      }
+    },
+    "serviceCard": {
+      "active": "Activo",
+      "service": "Servicio:",
+      "specialty": "Especialidad:",
+      "priceOnRequest": "Precio a consultar",
+      "category": "Categoría",
+      "viewMore": "Ver más",
+      "serviceInProgress": "Servicio en progreso",
+      "serviceCompleted": "Servicio completado"
+    },
+    "personalInformation": {
+      "title": "Información Personal",
+      "fullName": "Nombre Completo",
+      "age": "Edad",
+      "years": "años",
+      "countryOfResidence": "País de Residencia",
+      "language": "Idioma",
+      "birthdate": "Fecha de Nacimiento",
+      "phone": "Teléfono",
+      "email": "Correo Electrónico",
+      "gender": {
+        "label": "Género",
+        "male": "Masculino",
+        "female": "Femenino",
+        "other": "Otro",
+        "notSpecified": "No especificado"
+      },
+      "memberSince": "Miembro desde",
+      "emailStatus": "Estado del correo",
+      "verified": "Verificado",
+      "pendingVerification": "Pendiente de verificación",
+      "notSpecified": "No especificado"
+    },
+    "editProfile": {
+      "title": "Tu perfil",
+      "description": "Verifica y actualiza tu información para que puedan encontrarte y conocerte mejor",
+      "toast": {
+        "personalInfoUpdated": "Información personal actualizada correctamente",
+        "projectInfoUpdated": "Información del grupo actualizada correctamente",
+        "profileCompleteInfo": "Para completar tu perfil, asegúrate de agregar: {{fields}}",
+        "missingProject": "Proyecto musical no encontrado",
+        "missingGenre": "Al menos un género musical",
+        "missingDiscography": "Al menos un Álbum, EP o Single",
+        "missingProfileImage": "Imagen de perfil",
+        "missingCoverImage": "Imagen de portada",
+        "missingBiography": "Biografía",
+        "serverError": "Error del servidor. Por favor, intenta nuevamente más tarde o contacta al soporte técnico.",
+        "invalidData": "Datos inválidos. Por favor, verifica la información e intenta nuevamente.",
+        "noPermission": "No tienes permisos para realizar esta acción.",
+        "updateError": "Error al actualizar la información. Por favor, intenta nuevamente."
+      },
+      "timeOnPlatform": {
+        "month": "{{count}} mes",
+        "month_other": "{{count}} meses",
+        "year": "{{count}} año",
+        "year_other": "{{count}} años"
+      },
+      "accountSection": {
+        "personalInfo": {
+          "title": "Información personal",
+          "description": "Mantén tus datos generales actualizados para que puedan contactarte fácilmente.",
+          "fullName": "Nombre Completo",
+          "countryOfResidence": "País de residencia",
+          "city": "Ciudad",
+          "address": "Dirección",
+          "birthdate": "Fecha de nacimiento",
+          "birthdateRequired": "Fecha de nacimiento es requerida",
+          "gender": "Género",
+          "phone": "Teléfono (opcional)",
+          "language": "Idioma",
+          "updating": "Actualizando...",
+          "update": "Actualizar"
+        },
+        "serviceTaxonomy": {
+          "title": "Taxonomía de Servicios / Eventos",
+          "verticals": "Verticales",
+          "workArea": "Área de trabajo",
+          "updating": "Actualizando...",
+          "update": "Actualizar"
+        },
+        "signInInfo": {
+          "title": "Datos de registro",
+          "description": "Actualiza los datos con los que ingresarás a tu cuenta",
+          "username": "Nombre de usuario",
+          "email": "Correo electrónico"
+        }
+      },
+      "projectSection": {
+        "projectInfo": {
+          "title": "Información de artista",
+          "description": "Actualiza cómo te verán y encontrarán en la plataforma",
+          "biography": "Biografía",
+          "bandName": "Nombre de la banda",
+          "yearsOfExperience": "Años de experiencia",
+          "languages": "Idiomas",
+          "searchLanguages": "Buscar idiomas...",
+          "update": "Actualizar"
+        },
+        "gallery": {
+          "title": "Galería",
+          "of": "de",
+          "addImage": "Añadir imagen",
+          "noImages": "No hay imágenes en tu galería",
+          "startAdding": "Comienza a añadir imágenes para mostrar tu trabajo",
+          "clickButton": "Haz clic en el botón de arriba para agregar tu primera imagen",
+          "maxImagesReached": "Has alcanzado el límite máximo de {{max}} imágenes en la galería",
+          "addModal": {
+            "title": "Añadir Imagen a la Galería",
+            "selectImage": "Seleccionar imagen",
+            "selectFile": "Seleccionar archivo",
+            "changeImage": "Cambiar imagen",
+            "dragDrop": "Arrastra y suelta una imagen aquí, o haz clic para seleccionar",
+            "formats": "Formatos: JPG, PNG, WEBP. Máximo 5MB",
+            "adjustPosition": "Ajustar posición de miniatura",
+            "adjustInfo": "Haz clic y arrastra en la imagen de vista previa para ajustar cómo se verá la miniatura",
+            "descriptionLabel": "Descripción (opcional)",
+            "descriptionPlaceholder": "Añade una descripción para tu imagen...",
+            "descriptionHelp": "Una buena descripción ayuda a los visitantes a entender tu trabajo",
+            "cancel": "Cancelar",
+            "upload": "Subir imagen",
+            "uploading": "Subiendo..."
+          },
+          "deleteModal": {
+            "title": "Confirmar eliminación",
+            "warning": "¿Estás seguro?",
+            "message": "Esta acción no se puede deshacer. La imagen será eliminada permanentemente de tu galería.",
+            "reviewImage": "Revisa la imagen que será eliminada:",
+            "cancel": "Cancelar",
+            "delete": "Eliminar",
+            "deleting": "Eliminando..."
+          },
+          "toast": {
+            "uploadSuccess": "Imagen agregada a la galería exitosamente",
+            "deleteSuccess": "Imagen eliminada de la galería exitosamente",
+            "invalidFormat": "Formato de archivo no válido. Use JPG, PNG o WEBP.",
+            "fileTooLarge": "El archivo es demasiado grande. Máximo 5MB.",
+            "uploadError": "Error al subir la imagen. Por favor, intenta de nuevo.",
+            "deleteError": "Error al eliminar la imagen. Por favor, intenta de nuevo.",
+            "processError": "Error: No se pudo procesar la imagen",
+            "serverError": "Error en la respuesta del servidor",
+            "invalidFile": "Error: Archivo inválido o formato no soportado",
+            "imageNotFound": "Error: Imagen no encontrada",
+            "noPermission": "Error: No tienes permisos para eliminar esta imagen"
+          }
+        },
+        "musicalGenres": {
+          "title": "Géneros musicales",
+          "description": "Comparte los géneros musicales que te identifican y que más trabajes en tus canciones",
+          "addGenre": "Añadir género"
+        },
+        "musicCatalogue": {
+          "title": "Carrera Musical",
+          "description": "Comparte más acerca de tu carrera, canciones, y álbumes que has creado.",
+          "album": "Álbum",
+          "ep": "EP",
+          "albums": {
+            "title": "Álbumes",
+            "noEntries": "No hay entradas en el catálogo",
+            "add": "Añadir álbum",
+            "delete": "Eliminar",
+            "deleting": "Eliminando..."
+          },
+          "eps": {
+            "title": "EPs",
+            "add": "Añadir EP"
+          },
+          "singles": {
+            "title": "Singles",
+            "unknownAlbum": "Álbum desconocido",
+            "add": "Añadir Single",
+            "delete": "Eliminar",
+            "deleting": "Eliminando...",
+            "edit": "Editar"
+          },
+          "videos": {
+            "title": "Videos Musicales",
+            "loading": "Cargando videos...",
+            "noVideos": "No hay videos musicales. Añade tu primer video.",
+            "proposeNew": "Proponer Nuevo Video",
+            "published": "Videos Publicados",
+            "drafts": "Propuestas de Videos",
+            "public": "Público",
+            "deleteVideo": "Eliminar video",
+            "deleteDraft": "Eliminar propuesta",
+            "status": {
+              "pending": "Pendiente de revisión",
+              "approved": "Aprobado",
+              "rejected": "Rechazado"
+            },
+            "submitted": "Enviado",
+            "reviewed": "Revisado",
+            "reviewerComments": "Comentarios del revisor",
+            "modal": {
+              "title": "Proponer Video Musical",
+              "captionLabel": "Título/Descripción del Video",
+              "captionPlaceholder": "Ej: Concierto en Madrid 2025",
+              "captionCounter": "caracteres",
+              "urlLabel": "URL del Video de YouTube",
+              "urlPlaceholder": "https://youtube.com/watch?v=...",
+              "urlFormat": "Formato: https://youtube.com/watch?v=... o https://youtu.be/...",
+              "importantTitle": "Importante:",
+              "importantMessage": "Tu video será revisado por un administrador antes de ser publicado. Asegúrate de que el contenido sea apropiado y de buena calidad.",
+              "cancel": "Cancelar",
+              "submit": "Enviar Propuesta",
+              "submitting": "Enviando..."
+            },
+            "process": {
+              "title": "Proceso de publicación de videos:",
+              "step1": "Envía una propuesta con el enlace de tu video de YouTube",
+              "step2": "Un administrador revisará tu propuesta",
+              "step3": "Si es aprobada, el video se publicará en tu perfil público",
+              "step4": "Si es rechazada, recibirás comentarios sobre el motivo"
+            },
+            "errors": {
+              "loadVideos": "Error al cargar los videos",
+              "invalidUrl": "Por favor, usa un enlace válido de YouTube que comience con https://youtube.com/watch?v= o https://youtu.be/",
+              "submitDraft": "Error al enviar la propuesta de video",
+              "deleteDraft": "Error al eliminar la propuesta",
+              "deleteVideo": "Error al eliminar el video publicado"
+            },
+            "confirmDelete": {
+              "draft": "¿Estás seguro de que quieres eliminar esta propuesta?",
+              "video": "¿Estás seguro de que quieres eliminar este video publicado? Esta acción no se puede deshacer."
+            }
+          }
+        }
+      },
+      "modals": {
+        "addAlbum": {
+          "titleAlbum": "Nuevo Álbum",
+          "titleEP": "Nuevo EP",
+          "albumTitle": "Título del Álbum",
+          "epTitle": "Título del EP",
+          "urlLabel": "URL del álbum/EP",
+          "urlInfo": "Solo se admiten enlaces de Spotify en este momento. Ejemplo:",
+          "addCover": "+ Añadir portada",
+          "saving": "Guardando {{type}}...",
+          "cancel": "Cancelar",
+          "save": "Guardar",
+          "album": "álbum",
+          "ep": "ep",
+          "fetchingSpotify": "Cargando desde Spotify...",
+          "spotifyError": "No se pudo cargar el álbum desde Spotify. Por favor verifica la URL.",
+          "spotifyFound": "¡Álbum encontrado en Spotify!",
+          "track": "canción",
+          "tracks": "canciones"
+        },
+        "uploadImage": {
+          "profilePhoto": "Foto de perfil",
+          "coverImage": "Imagen de portada",
+          "updatePhoto": "Actualiza foto",
+          "uploading": "Subiendo...",
+          "formatInfo": "Formato JPG, PNG, Max 5MB",
+          "modalTitleProfile": "Actualizar foto de perfil",
+          "modalTitleCover": "Actualizar imagen de portada",
+          "selectDescription": "Selecciona una nueva imagen para tu {{type}}. La imagen será redimensionada automáticamente.",
+          "profile": "perfil",
+          "cover": "portada",
+          "selectProfile": "+ Seleccionar foto de perfil",
+          "selectCover": "+ Seleccionar imagen de portada",
+          "preview": "Vista previa:",
+          "type": "Tipo:",
+          "cancel": "Cancelar",
+          "accept": "Aceptar",
+          "toast": {
+            "noFileSelected": "No se ha seleccionado ningún archivo",
+            "profileUpdated": "Foto de perfil actualizada exitosamente",
+            "coverUpdated": "Imagen de portada actualizada exitosamente",
+            "serverError": "Error en la respuesta del servidor",
+            "invalidFile": "Error: Archivo inválido o formato no soportado",
+            "fileTooLarge": "Error: El archivo es demasiado grande",
+            "uploadError": "Error al subir la imagen. Por favor, intenta de nuevo."
+          }
+        }
+      }
+    }
+  },
+  "members": {
+    "title": "Miembros del Grupo",
+    "description": "Gestiona los miembros de tu grupo musical y sus permisos",
+    "descriptionOwner": "Administra los miembros de tu grupo musical y controla el acceso a las diferentes funcionalidades.",
+    "descriptionMember": "Visualiza los miembros de tu grupo musical.",
+    "notGroup": {
+      "message": "Esta sección está disponible solo para perfiles de tipo \"Grupo\".",
+      "individual": "Proyecto Individual",
+      "individualMessage": "Los perfiles individuales no requieren gestión de miembros."
+    },
+    "owner": {
+      "title": "Administrador del Grupo",
+      "description": "Administrador principal del grupo",
+      "defaultName": "Administrador",
+      "noEmail": "Sin email especificado",
+      "badge": "Propietario"
+    },
+    "registered": {
+      "title": "Miembros registrados",
+      "descriptionOwner": "Agrega y edita los miembros que participan en tu grupo",
+      "descriptionMember": "Lista de los miembros que actualmente forman parte de tu grupo musical."
+    },
+    "buttons": {
+      "invite": "Invitar Miembros",
+      "refresh": "Refrescar",
+      "refreshTitle": "Refrescar miembros",
+      "sending": "Enviando invitaciones..."
+    },
+    "table": {
+      "headers": {
+        "name": "Nombre del miembro",
+        "email": "Email",
+        "role": "Rol",
+        "actions": "Acciones"
+      }
+    },
+    "loading": "Cargando miembros…",
+    "empty": {
+      "title": "No se encontraron miembros adicionales.",
+      "message": "Intenta invitar a un nuevo miembro haciendo click en el botón \"Invitar Miembro\"."
+    },
+    "modal": {
+      "title": "Invitar nuevos miembros",
+      "description": "Invita uno o varios músicos a unirse a tu grupo. Puedes pegar una lista de emails desde Excel o cualquier otra fuente.",
+      "emailLabel": "Emails de los músicos",
+      "emailPlaceholder": "Escribe o pega emails separados por comas, espacios o saltos de línea...",
+      "roleLabel": "Rol en el grupo (opcional)",
+      "rolePlaceholder": "Guitarrista, Baterista, Vocalista, etc.",
+      "messageLabel": "Mensaje personalizado (opcional)",
+      "messagePlaceholder": "Escribe un mensaje personalizado para la invitación...",
+      "cancel": "Cancelar",
+      "send": "Enviar",
+      "invitation": "Invitación",
+      "invitations": "Invitaciones",
+      "sendingCount": "Enviando"
+    },
+    "invitation": {
+      "messageWithRole": "Te invitamos a unirte a nuestro grupo musical como {{role}}. ¡Esperamos que puedas formar parte de nuestro equipo!",
+      "messageDefault": "Te invitamos a unirte a nuestro grupo musical. ¡Esperamos que puedas formar parte de nuestro equipo!"
+    },
+    "errors": {
+      "noProject": "Error: No se pudo identificar el grupo musical",
+      "noEmails": "Debes agregar al menos un email",
+      "serverError": "Error en la respuesta del servidor",
+      "invalidData": "Error: Datos de invitación inválidos",
+      "notFound": "Error: grupo musical no encontrado",
+      "noPermission": "Error: No tienes permisos para enviar invitaciones",
+      "general": "Error al enviar las invitaciones. Por favor, intenta de nuevo.",
+      "apiMessage": "Error: {{message}}",
+      "emailError": "Error en los emails: {{error}}"
+    },
+    "success": {
+      "invitationsSent": "✉️ {{count}} invitación enviada exitosamente",
+      "invitationsSent_other": "✉️ {{count}} invitaciones enviadas exitosamente"
+    },
+    "invitations": {
+      "title": "Invitaciones Pendientes",
+      "description": "Visualiza y gestiona las invitaciones que has enviado a potenciales miembros del grupo.",
+      "loading": "Cargando invitaciones...",
+      "empty": {
+        "title": "No hay invitaciones pendientes",
+        "message": "Aún no has enviado invitaciones o todas han sido respondidas."
+      },
+      "table": {
+        "email": "Email",
+        "status": "Estado",
+        "sentAt": "Enviada",
+        "expiresAt": "Expira",
+        "actions": "Acciones"
+      },
+      "status": {
+        "pending": "Pendiente",
+        "accepted": "Aceptada",
+        "rejected": "Rechazada",
+        "expired": "Expirada"
+      },
+      "actions": {
+        "details": "Detalles",
+        "delete": "Eliminar"
+      },
+      "confirmDelete": "¿Estás seguro de que deseas eliminar la invitación enviada a {{email}}?",
+      "deleteSuccess": "✓ Invitación eliminada exitosamente",
+      "errors": {
+        "fetchError": "Error al cargar las invitaciones",
+        "detailsError": "Error al cargar los detalles de la invitación",
+        "deleteError": "Error al eliminar la invitación"
+      },
+      "modal": {
+        "title": "Detalles de la Invitación",
+        "bandName": "Banda/Grupo",
+        "email": "Email Invitado",
+        "message": "Mensaje de Invitación",
+        "noMessage": "Sin mensaje personalizado",
+        "sentAt": "Enviada",
+        "expiresAt": "Expira",
+        "respondedAt": "Respondida",
+        "expired": "Esta invitación ha expirado",
+        "close": "Cerrar",
+        "noData": "No hay datos de invitación disponibles"
+      }
+    }
+  },
+  "events": {
+    "aside": {
+      "scouting": {
+        "title": "Documento de Scouting",
+        "call": "Revisa la propuesta que hemos preparado para tu evento.",
+        "description": "Aprueba y/o Descarga el documento de scouting para tu evento, que incluye todos los detalles e información sobre los músicos y servicios seleccionados.",
+        "download": "Descargar Documento de Scouting",
+        "proposalAmount": "Monto de la propuesta",
+        "proposalAccepted": "Has aprobado esta propuesta.",
+        "proposalRejected": "Has rechazado esta propuesta."
+      },
+      "resume": {
+        "assignedTitle": "Músico asignado",
+        "allMusicians": "Todos los músicos",
+        "availableTitle": "Músicos sugeridos"
+      },
+      "checkin": {
+        "title": "Checklist del evento",
+        "call": "Revisa el checklist realizado por el músico después del evento.",
+        "viewCheckin": "Ver Checklist",
+        "empty": "Aún no han asignado items al checklist.",
+        "description": "Consulta el checklist que el músico ha completado tras la finalización del evento, incluyendo detalles sobre su desempeño y cualquier comentario adicional."
+      }
+    }
+  },
+  "notificacions": {
+    "scoutingSuccess": "¡El documento de scouting ha sido aprobado exitosamente!",
+    "scoutingError": "Error al aprobar el documento de scouting. Por favor, intenta nuevamente.",
+    "musicHired": "¡Felicidades! Has contratado a {{musicianName}} para tu evento.",
+    "musicHireError": "Error al contratar a {{musicianName}}. Por favor, intenta nuevamente.",
+    "hiringAccepted": "Contratación confirmada exitosamente",
+    "hiringAcceptError": "Error al confirmar la contratación",
+    "hiringRejected": "Contratación rechazada",
+    "hiringRejectError": "Error al rechazar la contratación",
+    "hiringRejectNotesRequired": "Por favor, indica el motivo del rechazo",
+    "checklistItemCompleted": "Actividad marcada como completada",
+    "checklistItemError": "Error al marcar la actividad como completada"
+  },
+  "modals": {
+    "acceptProposal": {
+      "title": "Aprobar propuesta",
+      "confirm": "Confirma que aceptas esta propuesta por un monto de ${{amount}}.",
+      "rejectReasonPlaceholder": "Motivo del rechazo (opcional)",
+      "proposalAccepted": "Su propuesta fue aceptada",
+      "proposalRejected": "Su propuesta fue rechazada"
+    },
+    "acceptProposalTitle": "Aprobar propuesta",
+    "confirmAcceptProposal": "Confirma que aceptas esta propuesta por un monto de ${{amount}}.",
+    "confirmRejectProposal": "¿Estás seguro que deseas rechazar esta propuesta?",
+    "rejectReasonPlaceholder": "Motivo del rechazo (opcional)",
+    "proposalAccepted": "Su propuesta fue aceptada",
+    "proposalRejected": "Su propuesta fue rechazada",
+    "proposalAcceptedTitle": "Propuesta Aceptada",
+    "proposalRejectedTitle": "Propuesta Rechazada",
+    "acceptHiring": {
+      "title": "Confirmar contratación",
+      "description": "¿Deseas confirmar la contratación para este evento?"
+    },
+    "rejectHiring": {
+      "title": "Rechazar contratación",
+      "description": "¿Desea rechazar esta contratación?",
+      "notesPlaceholder": "Motivo del rechazo..."
+    }
+  },
+  "ratings": {
+    "rate": "Califica {{name}}",
+    "share_experience": "Comparte cómo fue tu experiencia con {{name}} y poder seguir recomendándolo para otros usuarios.",
+    "extra_ratings": "Calificaciones extras",
+    "comments_placeholder": "Comentarios",
+    "finish": "Finalizar",
+    "service_offered": "Servicio ofertado",
+    "arrived_on_time": "Llegó a tiempo",
+    "satisfied_attendees": "Satisfació a los asistentes?",
+    "instrument_handling": "Manejo de instrumentos"
+  },
+  "ordenes": {
+    "completed": "Completados"
+  }
+}

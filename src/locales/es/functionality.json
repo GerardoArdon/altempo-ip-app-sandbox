@@ -1,0 +1,129 @@
+{
+    "sideBarTabs": {
+        "dashboard": "Tu Organizador",
+        "profile": "Mi Perfil",
+        "members": "Miembros",
+        "instruments": "Instrumentos",
+        "services": "Servicios",
+        "availability": "Disponibilidad",
+        "musics": "Músicos",
+        "events": "Eventos"
+    },
+    "sideBarGroups": {
+        "mainMenu": "Menú Principal"
+    },
+    "controlCenter": {
+        "title": "Centro de Control",
+        "viewAllProfiles": "Ver Todos los Perfiles",
+        "createNewProject": "Crear Nuevo Proyecto",
+        "config": "Configuración",
+        "support": "Ayuda y Soporte",
+        "logout": "Cerrar Sesión"
+    },
+    "projectTypes": {
+        "band": "Banda",
+        "personal": "Personal"
+    },
+    "projectRoles": {
+        "owner": "Propietario",
+        "collaborator": "Colaborador"
+    },
+    "whatsNext": {
+        "conceptDefined": {
+            "title": "Continúa con el siguiente paso",
+            "description": "Confirma la información requerida para avanzar en tu evento."
+        },
+        "orderCancelled": {
+            "title": "Tu has cancelado la orden",
+            "description": "Tu orden ha sido cancelada exitosamente. Si necesitas más ayuda o deseas realizar una nueva orden, estamos aquí para apoyarte."
+        },
+        "default": {
+            "title": "Continúa con el siguiente paso",
+            "description": "Revisa las acciones pendientes para que tu evento siga avanzando."
+        }
+    },
+    "stepper": {
+        "conceptualization": {
+            "name": "Conceptualización",
+            "action": "Completar conceptualización",
+            "info": "Damos forma a la idea musical de tu evento",
+            "child": [
+                {
+                    "slug": "conceptualization_brief_completed",
+                    "name": "Brief del proyecto completado",
+                    "action": "Completar brief",
+                    "info": "Ya entendimos el objetivo, el tipo de evento y el ambiente musical que buscas alineado al ADN de tu marca."
+                }
+            ]
+        },
+        "scouting": {
+            "name": "Scouting",
+            "action": "Iniciar scouting",
+            "info": "Seleccionamos y coordinamos al talento ideal",
+            "child": [
+                {
+                    "slug": "scouting_talent_recommended",
+                    "name": "Talento recomendado",
+                    "action": "Contratar talento",
+                    "info": "Te presentamos músicos alineados al estilo y objetivos del evento."
+                },
+                {
+                    "slug": "scouting_availability_confirmed",
+                    "name": "Disponibilidad confirmada",
+                    "action": "Confirmar disponibilidad",
+                    "info": "Verificamos que el talento esté disponible en fecha, horario y formato."
+                },
+                {
+                    "slug": "scouting_logistics_reviewed",
+                    "name": "Logística revisada",
+                    "action": "Revisar logística",
+                    "info": "Confirmamos requerimientos técnicos, tiempos y necesidades operativas."
+                }
+            ]
+        },
+        "execution": {
+            "name": "Ejecución",
+            "action": "Preparar ejecución",
+            "info": "Preparamos todo para el día del evento",
+            "child": [
+                {
+                    "slug": "execution_payments_completed",
+                    "name": "Pagos realizados",
+                    "action": "Realizar pagos",
+                    "info": "Se completan los pagos correspondientes al talento y proveedores."
+                },
+                {
+                    "slug": "execution_artist_checkin_completed",
+                    "name": "Checklist de artistas completado",
+                    "action": "Ver checklist",
+                    "info": "Los músicos llegan y se registran correctamente en el evento."
+                }
+            ]
+        },
+        "event_completed": {
+            "name": "Evento realizado",
+            "action": "Finalizar evento",
+            "info": "Cerramos el proyecto y recopilamos aprendizajes",
+            "child": [
+                {
+                    "slug": "event_completed_success",
+                    "name": "Evento completado con éxito",
+                    "action": "Confirmar finalización del evento",
+                    "info": "El evento se llevó a cabo según lo planeado."
+                },
+                {
+                    "slug": "event_completed_project_closed",
+                    "name": "Proyecto cerrado",
+                    "action": "Cerrar proyecto",
+                    "info": "Finalizamos el proceso administrativo y operativo del evento."
+                },
+                {
+                    "slug": "event_completed_feedback_collected",
+                    "name": "Feedback recopilado",
+                    "action": "Enviar feedback",
+                    "info": "Recogemos tu opinión y la del talento para mejorar futuras experiencias con analítica sobre el cumplimiento de objetivos ."
+                }
+            ]
+        }
+    }
+}

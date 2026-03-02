@@ -1,0 +1,125 @@
+{
+  "title": "Tu disponibilidad",
+  "description": "Comparte la disponibilidad que tendrás para ofrecer tus servicios y contrataciones.",
+  "generalAvailability": {
+    "title": "Disponibilidad General",
+    "description": "Comparte la disponibilidad que tendrás en general para tus\nactividades."
+  },
+  "modalityAvailability": {
+    "title": "Disponibilidad por Modalidad",
+    "description": "Selecciona los días específicos en los que estarás disponible para ofrecer tus servicios."
+  },
+  "timezone": {
+    "label": "Define tu zona horaria",
+    "loading": "Cargando zonas horarias...",
+    "error": "Error al cargar las zonas horarias",
+    "searchPlaceholder": "Buscar zona horaria..."
+  },
+  "days": {
+    "monday": "Lunes",
+    "tuesday": "Martes",
+    "wednesday": "Miércoles",
+    "thursday": "Jueves",
+    "friday": "Viernes",
+    "saturday": "Sábado",
+    "sunday": "Domingo"
+  },
+  "timeLabels": {
+    "from": "Desde",
+    "to": "Hasta",
+    "morning": "Mañana",
+    "afternoon": "Tarde",
+    "night": "Noche",
+    "allDay": "Día completo"
+  },
+  "messages": {
+    "loadingAvailability": "Cargando disponibilidad...",
+    "errorLoading": "Error al cargar la disponibilidad",
+    "savingAvailability": "Guardando disponibilidad...",
+    "successSave": "Disponibilidad guardada exitosamente",
+    "errorSave": "Error al guardar la disponibilidad",
+    "firstTimeSetup": "¡Bienvenido! Configura tu disponibilidad",
+    "firstTimeDescription": "Parece que es la primera vez que configuras tu disponibilidad. Comienza seleccionando los días y horas en las que estarás disponible para ofrecer tus servicios."
+  },
+  "actions": {
+    "addTimeSlot": "Agregar horario",
+    "removeTimeSlot": "Eliminar horario",
+    "addTimeSlotTitle": "Agregar horario",
+    "clear": "Limpiar",
+    "copy": "Copiar",
+    "copyTo": "Copiar a:",
+    "mondayToFriday": "Lunes a Viernes"
+  },
+  "validation": {
+    "summary": "Resumen de Disponibilidad",
+    "activeDays": "días activos",
+    "weeklyHours": "horas semanales",
+    "validSchedule": "Horario válido",
+    "reviewErrors": "Revise los errores de validación",
+    "errorsInSchedule_one": "{{count}} error en tu horario",
+    "errorsInSchedule_other": "{{count}} errores en tu horario"
+  },
+  "specificDates": {
+    "title": "Disponibilidad Específica",
+    "description": "Selecciona días específicos en los que estarás disponible. Navega entre meses usando las flechas y alterna entre modalidades presencial y virtual.",
+    "daysSelected_one": "{{count}} día seleccionado",
+    "daysSelected_other": "{{count}} días seleccionados",
+    "daysSaved": "guardados",
+    "selectDaysTitle": "Selecciona tus días disponibles"
+  },
+  "monthlyAvailability": {
+    "title": "Disponibilidad Mensual",
+    "description": "Puedes definir la disponibilidad de días de calendario que estarás disponible para tus servicios, contrataciones, eventos y demás.",
+    "service": "Servicio",
+    "availability": "Disponibilidad",
+    "location": "Localización",
+    "serviceType": "Tipo de servicio",
+    "availableDates": "Fechas disponibles",
+    "locate": "Localizar",
+    "defineDates": "Definir fechas",
+    "types": {
+      "virtual": "Virtuales",
+      "onSite": "Presenciales",
+      "both": "Ambos"
+    }
+  },
+  "calendar": {
+    "weekDays": {
+      "mon": "Lun",
+      "tue": "Mar",
+      "wed": "Mié",
+      "thu": "Jue",
+      "fri": "Vie",
+      "sat": "Sáb",
+      "sun": "Dom"
+    },
+    "modality": {
+      "onSite": "Presencial",
+      "virtual": "Virtual"
+    },
+    "daysSelected_one": "{{count}} día seleccionado",
+    "daysSelected_other": "{{count}} días seleccionados",
+    "quickActions": {
+      "weekdays": "Días de semana",
+      "weekends": "Fines de semana",
+      "selectAll": "Seleccionar todos",
+      "clear": "Limpiar"
+    },
+    "navigation": {
+      "previousMonth": "Mes anterior",
+      "nextMonth": "Mes siguiente",
+      "goToToday": "Ir a hoy"
+    },
+    "footer": {
+      "useArrows": "Usa las flechas para navegar entre meses",
+      "onlyDaysOf": "Solo días de {{month}} disponibles",
+      "pastDaysDisabled": "Los días pasados están deshabilitados",
+      "dragHint": "💡 Mantén click y arrastra para seleccionar múltiples días, o usa Shift+Click para rangos"
+    },
+    "legend": {
+      "new": "Nuevo",
+      "saved": "Guardado",
+      "bothModalities": "Ambas modalidades"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+    "musicVerticals": {
+        "talentHunter": "Talent Hunter",
+        "musician": "Musician",
+        "student": "Student"
+    },
+    "clientTypes": {
+        "MUSICIAN": "Musician",
+        "TALENT_HUNTER": "Talent Hunter",
+        "STUDENT": "Student"
+    },
+    "accountTypes": {
+        "PERSONAL": "Personal",
+        "BUSINESS": "Business"
+    },
+    "serviceCategories": {
+        "MUSIC_LEARNING": "Music Learning",
+        "MUSIC_MARKETING": "Sync & Music Licensing",
+        "MUSIC_SETTING": "Live Music Curation",
+        "MUSIC_THERAPY": "Music Therapy"
+    },
+    "serviceCategoryDescriptions": {
+        "MUSIC_LEARNING": "Teach students and enthusiasts how to play musical instruments, master music production software, music theory, vocal techniques, and composition skills. Perfect for music teachers, private instructors, and academies.",
+        "MUSIC_MARKETING": "Design and execute music marketing strategies for businesses, artists, and brands. Includes advertising campaigns with music, sonic branding, jingle production, and consulting for musical market positioning.",
+        "MUSIC_SETTING": "Provide live music or musical ambiance for commercial and private events. Includes weddings, corporate events, parties, restaurants, hotels, and commercial spaces seeking to create unique atmospheres.",
+        "MUSIC_THERAPY": "Offer music therapy services for hospitals, rehabilitation centers, special education schools, and mental health organizations. Uses music as a therapeutic tool to improve patients' physical, emotional, and cognitive well-being."
+    },
+    "instruments": {
+        "GUITAR": "Guitar",
+        "PIANO": "Piano",
+        "DRUMS": "Drums",
+        "VIOLIN": "Violin",
+        "BASS": "Bass",
+        "SAXOPHONE": "Saxophone",
+        "TRUMPET": "Trumpet",
+        "VOICE": "Voice"
+    },
+    "statuses": {
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "IN_PROCESS": "In Process",
+        "COMPLETED": "Completed",
+        "CANCELLED": "Cancelled",
+        "ACTIVE": "Active",
+        "INACTIVE": "Inactive"
+    },
+    "genres": {
+        "ROCK": "Rock",
+        "POP": "Pop",
+        "JAZZ": "Jazz",
+        "CLASSICAL": "Classical",
+        "ELECTRONIC": "Electronic",
+        "LATIN": "Latin",
+        "REGGAETON": "Reggaeton",
+        "SALSA": "Salsa",
+        "BACHATA": "Bachata",
+        "MERENGUE": "Merengue"
+    },
+    "instrumentTypes": {
+        "INSTRUMENTO_MUSICAL": "Musical Instrument",
+        "ESCENOGRAFÍA": "Scenography"
+    },
+    "equipmentPage": {
+        "title": "Technical Equipment",
+        "subtitle": "Manage the instruments and equipment you use for your services and performances. These can be used for your own performances or, if you wish, made available for rental for third-party events.",
+        "registeredInstruments": "Registered equipment",
+        "addEditInstruments": "Add and manage all the equipment you use in your performances or services.",
+        "newInstrument": "Add equipment",
+        "refresh": "Refresh",
+        "refreshInstruments": "Refresh technical Equipment",
+        "loadingInstruments": "Loading technical Equipment…",
+        "noInstrumentsFound": "No instruments found.",
+        "tryAddingNew": "Try adding a new one by clicking the \"New Instrument\" button.",
+        "filterByType": "Filter by type",
+        "allTypes": "All types",
+        "instrumentSets": "Technical sets",
+        "instrumentSetsSubtitle": "Create and manage equipment bundles to include as part of your services or events. A set is a group of equipment you use together for a specific service",
+        "newSet": "New Set",
+        "loadingSets": "Loading technical sets…",
+        "noSetsFound": "No technical sets found.",
+        "noSetsHint": "Try creating a new one by clicking the \"New Techical Set\" button."
+    }
+}

@@ -1,0 +1,24 @@
+{
+  "estimated_capacity": {
+    "Less_than_50": {
+      "es": "Menos de 50",
+      "en": "Less than 50"
+    },
+    "50_and_100": {
+      "es": "Entre 50 y 100",
+      "en": "Between 50 and 100"
+    },
+    "100_and_300": {
+      "es": "Entre 100 y 300",
+      "en": "Between 100 and 300"
+    },
+    "300_and_500": {
+      "es": "Entre 300 y 500",
+      "en": "Between 300 and 500"
+    },
+    "more_than_500": {
+      "es": "Más de 500",
+      "en": "More than 500"
+    }
+  }
+}

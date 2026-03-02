@@ -1,0 +1,396 @@
+import cn from 'classnames'
+import { Buttons, StarRating } from '@/components'
+import { UserProfile } from '@/types'
+import Checkmark from '@assets/icons/checkmark.svg?react'
+import ArrowLeftIcon from '@assets/icons/arrow-left-white.svg?react'
+import Box from './components/Box'
+import Pill from './components/Pill'
+import styles from './styles'
+import { useEffect, useRef, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { useAuthStore } from '@/store/authStore'
+import { api } from '@/services/apiService'
+import { isSuccessStatusCode } from '@/utils/apiUtils'
+import { getPermissionsByAccountType, isMusicProjectOwner, isGroupMusicProject } from '@/utils/profileUtils'
+import YearsOfExperiencePill from './components/YearsOfExperiencePill'
+import RightbarMetricsProfile from './components/RightbarMetricsProfile'
+import PersonalInformationSection from './components/PersonalInformationSection'
+import { capitalize } from '@/utils/textUtils'
+import useDashboardMetrics from '../Music/hooks/useDashboardMetrics'
+import ServiceCard from './components/ServiceCard'
+import useServiceSummary from './hooks/useServiceSummary'
+import { ProjectInstrument } from '@/types/musicProject.model'
+import { useInstrumentTranslation } from '../Instruments/constants/instrumentConstants'
+import GalleryCarousel from './components/GalleryCarousel'
+import { useTranslation } from 'react-i18next'
+
+// Lightbox Modal Component
+const ImageLightbox: React.FC<{
+  imageUrl: string
+  onClose: () => void
+  closeLabel: string
+}> = ({ imageUrl, onClose, closeLabel }) => {
+  useEffect(() => {
+    // Prevent body scroll when modal is open
+    document.body.style.overflow = 'hidden'
+
+    // Handle escape key
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose()
+    }
+    window.addEventListener('keydown', handleEscape)
+
+    return () => {
+      document.body.style.overflow = 'unset'
+      window.removeEventListener('keydown', handleEscape)
+    }
+  }, [onClose])
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4"
+      onClick={onClose}
+    >
+      {/* Close button */}
+      <button
+        onClick={onClose}
+        className="absolute top-4 right-4 text-white hover:text-gray-300 transition-colors z-10"
+        aria-label={closeLabel}
+      >
+        <svg
+          className="w-8 h-8"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={2}
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+
+      {/* Image */}
+      <div
+        className="max-w-7xl max-h-full"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <img
+          src={imageUrl}
+          alt="Gallery image"
+          className="max-w-full max-h-[90vh] object-contain rounded-lg"
+        />
+      </div>
+    </div>
+  )
+}
+
+const MusicianProfile = () => {
+  const navigate = useNavigate()
+  const { t } = useTranslation('common')
+  const { user, setUser, musicProjectId } = useAuthStore()
+  const [isLoading, setIsLoading] = useState<boolean>(true)
+  const isFetching = useRef<boolean>(false)
+  const [lightboxImage, setLightboxImage] = useState<string | null>(null)
+  const { metrics } = useDashboardMetrics()
+  const { services: topServices, isLoading: servicesLoading } = useServiceSummary(musicProjectId)
+  const translateInstrument = useInstrumentTranslation()
+
+  useEffect(() => {
+    const init = async () => {
+      if (user) {
+        setIsLoading(false)
+        return
+      }
+      if (isFetching.current) return
+      isFetching.current = true
+      setIsLoading(true)
+      try {
+        const response = await api.get<UserProfile>('/auth/profile/')
+
+        if (response && isSuccessStatusCode(response.status)) {
+          const data = response.data as UserProfile
+          const currentProjectId = musicProjectId || data?.music_project?.[0]?.id || 0
+          const permissions =
+            (data as any)?.permissions ||
+            getPermissionsByAccountType(
+              (data as any)?.accountType,
+              false,
+              isGroupMusicProject(data, currentProjectId)
+            )
+          setUser({ ...(data as UserProfile), permissions } as UserProfile)
+        } else {
+          console.error(response?.message || 'Error fetching profile')
+        }
+      } catch (err) {
+        // apiService already handles 401 by logging out and redirecting
+        console.error('Failed to load profile', err)
+      } finally {
+        setIsLoading(false)
+        isFetching.current = false
+      }
+    }
+    init()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  if (isLoading) {
+    return (
+      <div className={cn(styles, 'flex items-center justify-center min-h-[50vh]')}>{t('profile.loading')}</div>
+    )
+  }
+  // UI-only convenience: some fields displayed here may not be part of the strict UserProfile type yet
+  const profile = user
+
+  const individualProject = profile?.music_project?.find((p) => p.id === musicProjectId)
+
+  const score = 0
+
+  const displayName: string | undefined = individualProject?.name || profile?.name
+  const ratingValue: number = score ?? 0
+  const biographyText = individualProject?.biography
+  const finishedEvents: number = metrics?.finished_events ?? 0
+  const activeServices: number = metrics?.total_active_services ?? 0
+  const yearsExperience: number = individualProject?.years_of_experience ?? 0
+  const genres: string[] =
+    individualProject?.music_genre_tags?.map((g: any) => g?.name)?.filter(Boolean) ?? []
+  const gallery: any[] =
+    individualProject?.gallery ?? []
+  const instruments: string[] =
+    individualProject?.instruments?.map(
+      (i: ProjectInstrument) => translateInstrument(i.instrument.description)
+    )?.filter(Boolean) ?? [];
+  const languages: any[] = (individualProject?.languages?.map((lang: any) => lang?.name)) ?? [];
+
+  return (
+    <div className={cn(styles)}>
+      <div className="container-profile mb-8">
+        <div
+          className="relative h-48 w-full bg-cover bg-no-repeat bg-center rounded-b-2xl flex justify-center"
+          style={{
+            backgroundImage: individualProject?.cover_image 
+              ? `url(${individualProject.cover_image})` 
+              : 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
+          }}
+        >
+          <div className='absolute top-4 left-4'>
+            <Buttons.DefaultButton
+              className="!bg-transparent"
+              onClick={() => navigate(-1)}
+            >
+              <ArrowLeftIcon className="icon" />
+              <span className="text-white">Regresar</span>
+            </Buttons.DefaultButton>
+          </div>
+          <div
+            className="image-profile"
+            style={{
+              backgroundImage: individualProject?.profile_image 
+                ? `url(${individualProject.profile_image})` 
+                : 'none',
+              backgroundColor: individualProject?.profile_image ? 'transparent' : '#e5e7eb'
+            }}
+          >
+            {!individualProject?.profile_image && (
+              <svg 
+                className="w-16 h-16 text-gray-400 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" 
+                fill="none" 
+                stroke="currentColor" 
+                viewBox="0 0 24 24"
+              >
+                <path 
+                  strokeLinecap="round" 
+                  strokeLinejoin="round" 
+                  strokeWidth={1.5} 
+                  d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" 
+                />
+              </svg>
+            )}
+            <Checkmark className="checkmark" />
+          </div>
+        </div>
+        <div className="description-profile">
+          <h1 className="font-bold text-3xl">{displayName}</h1>
+          {/* Location */}
+          <div>
+            {individualProject?.country && (
+              <div className="flex justify-center align-center gap-2 my-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                  fill="purple" viewBox="0 0 24 24" >
+                  <path d="M16 10c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4m-6 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2"></path><path d="M11.42 21.81c.17.12.38.19.58.19s.41-.06.58-.19c.3-.22 7.45-5.37 7.42-11.82 0-4.41-3.59-8-8-8s-8 3.59-8 8c-.03 6.44 7.12 11.6 7.42 11.82M12 4c3.31 0 6 2.69 6 6 .02 4.44-4.39 8.43-6 9.74-1.61-1.31-6.02-5.29-6-9.74 0-3.31 2.69-6 6-6"></path>
+                </svg>
+                <p className="text-gray-500">
+                  {individualProject.country.name}
+                </p>
+              </div>
+            )}
+          </div>
+          <StarRating rating={ratingValue} />
+          <p className="px-0 md:px-[10%] lg:px-[20%] mt-4 text-[#4E535C]">
+            {biographyText}
+          </p>
+
+          <div className="flex justify-center items-center gap-5 mt-5">
+            <div className="separator">
+              <p className="font-semibold">{finishedEvents}</p>
+              <p className="font-light">{t('profile.stats.finishedEvents')}</p>
+            </div>
+            <div className="separator">
+              <p className="font-semibold">{activeServices}</p>
+              <p className="font-light">{t('profile.stats.activeServices')}</p>
+            </div>
+            <div className="separator">
+              <p className="font-semibold">{yearsExperience}</p>
+              <p className="font-light">{t('profile.stats.yearsExperience')}</p>
+            </div>
+            <div>
+              {
+                isMusicProjectOwner(user!, musicProjectId!) && (
+                  <Buttons.OutlineButton
+                    className="cancel-button"
+                    type="button"
+                    onClick={() => navigate('/edit-profile')}
+                    disabled={isLoading}
+                  >
+                    <span className="paragraph-base">{t('profile.actions.editProfile')}</span>
+                  </Buttons.OutlineButton>
+                )
+              }
+            </div>
+          </div>
+        </div>
+        <div className="body-profile">
+          <Box>
+            <div className="flex flex-col md:flex-row">
+              <div className="w-full md:w-8/12 lg:w-9/12">
+                {/* Personal Information Section - Only music project owners (not publically visible) */}
+                {isMusicProjectOwner(user!, musicProjectId!) && user && (
+                  <PersonalInformationSection user={user} />
+                )}
+
+                <p className="text-[#18243E] font-inter mb-2 font-semibold text-xl">
+                  {t('profile.sections.aboutMe')}
+                </p>
+                <p className="text-[#4E535C]">{biographyText}</p>
+                <div className="mt-5 mb-2">
+                  <p className="font-medium text-[#8B93A0]">
+                    {t('profile.sections.musicGenres')}
+                  </p>
+                  <div className="flex flex-wrap gap-2 mt-2">
+                    {genres?.length > 0 ? (
+                      genres.map((genre: string) => (
+                        <Pill key={genre} name={capitalize(genre)} />
+                      ))
+                    ) : (
+                      <p className="text-gray-400 italic text-sm">
+                        {t('profile.empty.noGenres')}
+                      </p>
+                    )}
+                  </div>
+                </div>
+                <div className="mt-5 mb-2">
+                  <p className="font-medium text-[#8B93A0]">{t('profile.sections.experience')}</p>
+                  <div className="flex flex-wrap gap-2 mt-2">
+                    <YearsOfExperiencePill yearsOfExperience={yearsExperience} />
+                  </div>
+                <div>
+                  <p className="text-[#18243E] font-inter mb-2 font-semibold text-xl">
+                    {t('profile.sections.gallery')}
+                  </p>
+                  <GalleryCarousel 
+                    gallery={gallery} 
+                    onImageClick={setLightboxImage}
+                  />
+                </div>
+                </div>
+                <div className="mt-5 pb-5 mb-5 border-b-[1px] border-gray-200">
+                  <p className="font-medium text-[#8B93A0]">{t('profile.sections.instruments')}</p>
+                  <div className="flex flex-wrap gap-2 mt-2">
+                    {instruments?.length > 0 ? (
+                      instruments.slice(0, 5).map((band: string) => (
+                        <Pill key={band} name={band} />
+                      ))
+                    ) : (
+                      <p className="text-gray-400 italic text-sm">
+                        {t('profile.empty.noInstruments')}
+                      </p>
+                    )}
+                  </div>
+                </div>
+                <div className="mt-5 pb-5 mb-5 border-b-[1px] border-gray-200">
+                  <p className="font-medium text-[#8B93A0]">{t('profile.sections.languages')}</p>
+                  <div className="flex flex-wrap gap-2 mt-2">
+                    {languages?.length > 0 ? (
+                      languages.map((band: string) => (
+                        <Pill key={band} name={band} />
+                      ))
+                    ) : (
+                      <p className="text-gray-400 italic text-sm">
+                        {t('profile.empty.noLanguages')}
+                      </p>
+                    )}
+                  </div>
+                </div>
+                <div className="mt-5 pb-5 mb-5 border-b-[1px] border-gray-200">
+                  <div className="flex items-center justify-between mb-2">
+                    <p className="text-[#18243E] font-inter font-semibold text-xl">
+                      {t('profile.sections.myMainServices')}
+                    </p>
+                    {topServices.length > 0 && (
+                      <button
+                        onClick={() => navigate('/services/display')}
+                        className="px-4 py-2 bg-violet-600 text-white text-sm font-medium rounded-lg hover:bg-violet-700 transition-colors"
+                      >
+                        {t('profile.actions.viewAllServices')}
+                      </button>
+                    )}
+                  </div>
+                  {servicesLoading ? (
+                    <div className="flex items-center justify-center py-8">
+                      <div className="animate-spin rounded-full h-6 w-6 border-b-2 border-violet-600"></div>
+                      <span className="ml-2 text-gray-500 text-sm">{t('profile.empty.loadingServices')}</span>
+                    </div>
+                  ) : topServices.length > 0 ? (
+                    <div className="flex flex-col gap-3 mt-3">
+                      {topServices.map((service) => (
+                        <ServiceCard key={service.id} service={service} />
+                      ))}
+                    </div>
+                  ) : (
+                    <div className="flex items-center justify-center py-8 bg-gray-50 rounded-lg border-2 border-dashed border-gray-200">
+                      <div className="text-center">
+                        <span className="text-4xl text-gray-300 mb-2 block">🎵</span>
+                        <p className="text-gray-400 text-sm">
+                          {t('profile.empty.noServices')}
+                        </p>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+              <div className="w-full md:w-4/12 lg:w-3/12 p-4">
+                <div className="">
+                  <RightbarMetricsProfile />
+                </div>
+              </div>
+            </div>
+          </Box>
+        </div>
+      </div>
+
+      {/* Lightbox Modal */}
+      {lightboxImage && (
+        <ImageLightbox
+          imageUrl={lightboxImage}
+          onClose={() => setLightboxImage(null)}
+          closeLabel={t('profile.actions.close')}
+        />
+      )}
+    </div>
+  )
+}
+
+export default MusicianProfile

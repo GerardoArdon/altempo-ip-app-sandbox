@@ -1,0 +1,79 @@
+{
+  "Import useTranslation": {
+    "prefix": "usei18n",
+    "body": [
+      "import { useTranslation } from 'react-i18next'"
+    ],
+    "description": "Import useTranslation hook from react-i18next"
+  },
+  "Use Translation Hook": {
+    "prefix": "ti18n",
+    "body": [
+      "const { t } = useTranslation(['${1:common}'])"
+    ],
+    "description": "Initialize useTranslation hook"
+  },
+  "Translation - Common": {
+    "prefix": "t.common",
+    "body": [
+      "{t('common:${1:key}')}"
+    ],
+    "description": "Translation from common namespace"
+  },
+  "Translation - Availability": {
+    "prefix": "t.avail",
+    "body": [
+      "{t('availability:${1:key}')}"
+    ],
+    "description": "Translation from availability namespace"
+  },
+  "Translation - With Interpolation": {
+    "prefix": "t.inter",
+    "body": [
+      "{t('${1:namespace}:${2:key}', { ${3:variable}: ${4:value} })}"
+    ],
+    "description": "Translation with variable interpolation"
+  },
+  "Translation - With Plural": {
+    "prefix": "t.plural",
+    "body": [
+      "{t('${1:namespace}:${2:key}', { count: ${3:count} })}"
+    ],
+    "description": "Translation with pluralization"
+  },
+  "Translation - With Fallback": {
+    "prefix": "t.fallback",
+    "body": [
+      "{t('${1:namespace}:${2:key}', '${3:Fallback text}')}"
+    ],
+    "description": "Translation with fallback text"
+  },
+  "Translation - Button": {
+    "prefix": "t.button",
+    "body": [
+      "{t('common:buttons.${1:save}')}"
+    ],
+    "description": "Translation for button text"
+  },
+  "Translation - Action": {
+    "prefix": "t.action",
+    "body": [
+      "{t('common:actions.${1:loading}')}"
+    ],
+    "description": "Translation for action text"
+  },
+  "Translation - Error": {
+    "prefix": "t.error",
+    "body": [
+      "{t('common:errors.${1:generic}')}"
+    ],
+    "description": "Translation for error message"
+  },
+  "Translation - Validation": {
+    "prefix": "t.valid",
+    "body": [
+      "{t('common:validation.${1:required}')}"
+    ],
+    "description": "Translation for validation message"
+  }
+}

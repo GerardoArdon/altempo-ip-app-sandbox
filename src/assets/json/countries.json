@@ -1,0 +1,972 @@
+[
+  {
+    "code": "AF",
+    "spanish": "Afganistán",
+    "english": "Afghanistan"
+  },
+  {
+    "code": "AL",
+    "spanish": "Albania",
+    "english": "Albania"
+  },
+  {
+    "code": "DE",
+    "spanish": "Alemania",
+    "english": "Germany"
+  },
+  {
+    "code": "AD",
+    "spanish": "Andorra",
+    "english": "Andorra"
+  },
+  {
+    "code": "AO",
+    "spanish": "Angola",
+    "english": "Angola"
+  },
+  {
+    "code": "AG",
+    "spanish": "Antigua y Barbuda",
+    "english": "Antigua and Barbuda"
+  },
+  {
+    "code": "SA",
+    "spanish": "Arabia Saudita",
+    "english": "Saudi Arabia"
+  },
+  {
+    "code": "DZ",
+    "spanish": "Argelia",
+    "english": "Algeria"
+  },
+  {
+    "code": "AR",
+    "spanish": "Argentina",
+    "english": "Argentina"
+  },
+  {
+    "code": "AM",
+    "spanish": "Armenia",
+    "english": "Armenia"
+  },
+  {
+    "code": "AU",
+    "spanish": "Australia",
+    "english": "Australia"
+  },
+  {
+    "code": "AT",
+    "spanish": "Austria",
+    "english": "Austria"
+  },
+  {
+    "code": "AZ",
+    "spanish": "Azerbaiyán",
+    "english": "Azerbaijan"
+  },
+  {
+    "code": "BS",
+    "spanish": "Bahamas",
+    "english": "Bahamas"
+  },
+  {
+    "code": "BD",
+    "spanish": "Bangladés",
+    "english": "Bangladesh"
+  },
+  {
+    "code": "BB",
+    "spanish": "Barbados",
+    "english": "Barbados"
+  },
+  {
+    "code": "BH",
+    "spanish": "Baréin",
+    "english": "Bahrain"
+  },
+  {
+    "code": "BE",
+    "spanish": "Bélgica",
+    "english": "Belgium"
+  },
+  {
+    "code": "BZ",
+    "spanish": "Belice",
+    "english": "Belize"
+  },
+  {
+    "code": "BJ",
+    "spanish": "Benín",
+    "english": "Benin"
+  },
+  {
+    "code": "BY",
+    "spanish": "Bielorrusia",
+    "english": "Belarus"
+  },
+  {
+    "code": "BO",
+    "spanish": "Bolivia",
+    "english": "Bolivia"
+  },
+  {
+    "code": "BA",
+    "spanish": "Bosnia y Herzegovina",
+    "english": "Bosnia and Herzegovina"
+  },
+  {
+    "code": "BW",
+    "spanish": "Botsuana",
+    "english": "Botswana"
+  },
+  {
+    "code": "BR",
+    "spanish": "Brasil",
+    "english": "Brazil"
+  },
+  {
+    "code": "BN",
+    "spanish": "Brunéi",
+    "english": "Brunei"
+  },
+  {
+    "code": "BG",
+    "spanish": "Bulgaria",
+    "english": "Bulgaria"
+  },
+  {
+    "code": "BF",
+    "spanish": "Burkina Faso",
+    "english": "Burkina Faso"
+  },
+  {
+    "code": "BI",
+    "spanish": "Burundi",
+    "english": "Burundi"
+  },
+  {
+    "code": "BT",
+    "spanish": "Bután",
+    "english": "Bhutan"
+  },
+  {
+    "code": "CV",
+    "spanish": "Cabo Verde",
+    "english": "Cape Verde"
+  },
+  {
+    "code": "KH",
+    "spanish": "Camboya",
+    "english": "Cambodia"
+  },
+  {
+    "code": "CM",
+    "spanish": "Camerún",
+    "english": "Cameroon"
+  },
+  {
+    "code": "CA",
+    "spanish": "Canadá",
+    "english": "Canada"
+  },
+  {
+    "code": "TD",
+    "spanish": "Chad",
+    "english": "Chad"
+  },
+  {
+    "code": "CL",
+    "spanish": "Chile",
+    "english": "Chile"
+  },
+  {
+    "code": "CN",
+    "spanish": "China",
+    "english": "China"
+  },
+  {
+    "code": "CY",
+    "spanish": "Chipre",
+    "english": "Cyprus"
+  },
+  {
+    "code": "CO",
+    "spanish": "Colombia",
+    "english": "Colombia"
+  },
+  {
+    "code": "KM",
+    "spanish": "Comoras",
+    "english": "Comoros"
+  },
+  {
+    "code": "CG",
+    "spanish": "Congo",
+    "english": "Congo"
+  },
+  {
+    "code": "KP",
+    "spanish": "Corea del Norte",
+    "english": "North Korea"
+  },
+  {
+    "code": "KR",
+    "spanish": "Corea del Sur",
+    "english": "South Korea"
+  },
+  {
+    "code": "CI",
+    "spanish": "Costa de Marfil",
+    "english": "Ivory Coast"
+  },
+  {
+    "code": "CR",
+    "spanish": "Costa Rica",
+    "english": "Costa Rica"
+  },
+  {
+    "code": "HR",
+    "spanish": "Croacia",
+    "english": "Croatia"
+  },
+  {
+    "code": "CU",
+    "spanish": "Cuba",
+    "english": "Cuba"
+  },
+  {
+    "code": "DK",
+    "spanish": "Dinamarca",
+    "english": "Denmark"
+  },
+  {
+    "code": "DM",
+    "spanish": "Dominica",
+    "english": "Dominica"
+  },
+  {
+    "code": "EC",
+    "spanish": "Ecuador",
+    "english": "Ecuador"
+  },
+  {
+    "code": "EG",
+    "spanish": "Egipto",
+    "english": "Egypt"
+  },
+  {
+    "code": "SV",
+    "spanish": "El Salvador",
+    "english": "El Salvador"
+  },
+  {
+    "code": "AE",
+    "spanish": "Emiratos Árabes Unidos",
+    "english": "United Arab Emirates"
+  },
+  {
+    "code": "ER",
+    "spanish": "Eritrea",
+    "english": "Eritrea"
+  },
+  {
+    "code": "SK",
+    "spanish": "Eslovaquia",
+    "english": "Slovakia"
+  },
+  {
+    "code": "SI",
+    "spanish": "Eslovenia",
+    "english": "Slovenia"
+  },
+  {
+    "code": "ES",
+    "spanish": "España",
+    "english": "Spain"
+  },
+  {
+    "code": "US",
+    "spanish": "Estados Unidos",
+    "english": "United States"
+  },
+  {
+    "code": "EE",
+    "spanish": "Estonia",
+    "english": "Estonia"
+  },
+  {
+    "code": "ET",
+    "spanish": "Etiopía",
+    "english": "Ethiopia"
+  },
+  {
+    "code": "PH",
+    "spanish": "Filipinas",
+    "english": "Philippines"
+  },
+  {
+    "code": "FI",
+    "spanish": "Finlandia",
+    "english": "Finland"
+  },
+  {
+    "code": "FJ",
+    "spanish": "Fiyi",
+    "english": "Fiji"
+  },
+  {
+    "code": "FR",
+    "spanish": "Francia",
+    "english": "France"
+  },
+  {
+    "code": "GA",
+    "spanish": "Gabón",
+    "english": "Gabon"
+  },
+  {
+    "code": "GM",
+    "spanish": "Gambia",
+    "english": "Gambia"
+  },
+  {
+    "code": "GE",
+    "spanish": "Georgia",
+    "english": "Georgia"
+  },
+  {
+    "code": "GH",
+    "spanish": "Ghana",
+    "english": "Ghana"
+  },
+  {
+    "code": "GD",
+    "spanish": "Granada",
+    "english": "Grenada"
+  },
+  {
+    "code": "GR",
+    "spanish": "Grecia",
+    "english": "Greece"
+  },
+  {
+    "code": "GT",
+    "spanish": "Guatemala",
+    "english": "Guatemala"
+  },
+  {
+    "code": "GN",
+    "spanish": "Guinea",
+    "english": "Guinea"
+  },
+  {
+    "code": "GW",
+    "spanish": "Guinea-Bisáu",
+    "english": "Guinea-Bissau"
+  },
+  {
+    "code": "GQ",
+    "spanish": "Guinea Ecuatorial",
+    "english": "Equatorial Guinea"
+  },
+  {
+    "code": "GY",
+    "spanish": "Guyana",
+    "english": "Guyana"
+  },
+  {
+    "code": "HT",
+    "spanish": "Haití",
+    "english": "Haiti"
+  },
+  {
+    "code": "HN",
+    "spanish": "Honduras",
+    "english": "Honduras"
+  },
+  {
+    "code": "HU",
+    "spanish": "Hungría",
+    "english": "Hungary"
+  },
+  {
+    "code": "IN",
+    "spanish": "India",
+    "english": "India"
+  },
+  {
+    "code": "ID",
+    "spanish": "Indonesia",
+    "english": "Indonesia"
+  },
+  {
+    "code": "IQ",
+    "spanish": "Irak",
+    "english": "Iraq"
+  },
+  {
+    "code": "IR",
+    "spanish": "Irán",
+    "english": "Iran"
+  },
+  {
+    "code": "IE",
+    "spanish": "Irlanda",
+    "english": "Ireland"
+  },
+  {
+    "code": "IS",
+    "spanish": "Islandia",
+    "english": "Iceland"
+  },
+  {
+    "code": "MH",
+    "spanish": "Islas Marshall",
+    "english": "Marshall Islands"
+  },
+  {
+    "code": "SB",
+    "spanish": "Islas Salomón",
+    "english": "Solomon Islands"
+  },
+  {
+    "code": "IL",
+    "spanish": "Israel",
+    "english": "Israel"
+  },
+  {
+    "code": "IT",
+    "spanish": "Italia",
+    "english": "Italy"
+  },
+  {
+    "code": "JM",
+    "spanish": "Jamaica",
+    "english": "Jamaica"
+  },
+  {
+    "code": "JP",
+    "spanish": "Japón",
+    "english": "Japan"
+  },
+  {
+    "code": "JO",
+    "spanish": "Jordania",
+    "english": "Jordan"
+  },
+  {
+    "code": "KZ",
+    "spanish": "Kazajistán",
+    "english": "Kazakhstan"
+  },
+  {
+    "code": "KE",
+    "spanish": "Kenia",
+    "english": "Kenya"
+  },
+  {
+    "code": "KG",
+    "spanish": "Kirguistán",
+    "english": "Kyrgyzstan"
+  },
+  {
+    "code": "KI",
+    "spanish": "Kiribati",
+    "english": "Kiribati"
+  },
+  {
+    "code": "KW",
+    "spanish": "Kuwait",
+    "english": "Kuwait"
+  },
+  {
+    "code": "LA",
+    "spanish": "Laos",
+    "english": "Laos"
+  },
+  {
+    "code": "LS",
+    "spanish": "Lesoto",
+    "english": "Lesotho"
+  },
+  {
+    "code": "LV",
+    "spanish": "Letonia",
+    "english": "Latvia"
+  },
+  {
+    "code": "LB",
+    "spanish": "Líbano",
+    "english": "Lebanon"
+  },
+  {
+    "code": "LR",
+    "spanish": "Liberia",
+    "english": "Liberia"
+  },
+  {
+    "code": "LY",
+    "spanish": "Libia",
+    "english": "Libya"
+  },
+  {
+    "code": "LI",
+    "spanish": "Liechtenstein",
+    "english": "Liechtenstein"
+  },
+  {
+    "code": "LT",
+    "spanish": "Lituania",
+    "english": "Lithuania"
+  },
+  {
+    "code": "LU",
+    "spanish": "Luxemburgo",
+    "english": "Luxembourg"
+  },
+  {
+    "code": "MK",
+    "spanish": "Macedonia del Norte",
+    "english": "North Macedonia"
+  },
+  {
+    "code": "MG",
+    "spanish": "Madagascar",
+    "english": "Madagascar"
+  },
+  {
+    "code": "MY",
+    "spanish": "Malasia",
+    "english": "Malaysia"
+  },
+  {
+    "code": "MW",
+    "spanish": "Malaui",
+    "english": "Malawi"
+  },
+  {
+    "code": "MV",
+    "spanish": "Maldivas",
+    "english": "Maldives"
+  },
+  {
+    "code": "ML",
+    "spanish": "Malí",
+    "english": "Mali"
+  },
+  {
+    "code": "MT",
+    "spanish": "Malta",
+    "english": "Malta"
+  },
+  {
+    "code": "MA",
+    "spanish": "Marruecos",
+    "english": "Morocco"
+  },
+  {
+    "code": "MU",
+    "spanish": "Mauricio",
+    "english": "Mauritius"
+  },
+  {
+    "code": "MR",
+    "spanish": "Mauritania",
+    "english": "Mauritania"
+  },
+  {
+    "code": "MX",
+    "spanish": "México",
+    "english": "Mexico"
+  },
+  {
+    "code": "FM",
+    "spanish": "Micronesia",
+    "english": "Micronesia"
+  },
+  {
+    "code": "MD",
+    "spanish": "Moldavia",
+    "english": "Moldova"
+  },
+  {
+    "code": "MC",
+    "spanish": "Mónaco",
+    "english": "Monaco"
+  },
+  {
+    "code": "MN",
+    "spanish": "Mongolia",
+    "english": "Mongolia"
+  },
+  {
+    "code": "ME",
+    "spanish": "Montenegro",
+    "english": "Montenegro"
+  },
+  {
+    "code": "MZ",
+    "spanish": "Mozambique",
+    "english": "Mozambique"
+  },
+  {
+    "code": "MM",
+    "spanish": "Myanmar",
+    "english": "Myanmar"
+  },
+  {
+    "code": "NA",
+    "spanish": "Namibia",
+    "english": "Namibia"
+  },
+  {
+    "code": "NR",
+    "spanish": "Nauru",
+    "english": "Nauru"
+  },
+  {
+    "code": "NP",
+    "spanish": "Nepal",
+    "english": "Nepal"
+  },
+  {
+    "code": "NI",
+    "spanish": "Nicaragua",
+    "english": "Nicaragua"
+  },
+  {
+    "code": "NE",
+    "spanish": "Níger",
+    "english": "Niger"
+  },
+  {
+    "code": "NG",
+    "spanish": "Nigeria",
+    "english": "Nigeria"
+  },
+  {
+    "code": "NO",
+    "spanish": "Noruega",
+    "english": "Norway"
+  },
+  {
+    "code": "NZ",
+    "spanish": "Nueva Zelanda",
+    "english": "New Zealand"
+  },
+  {
+    "code": "OM",
+    "spanish": "Omán",
+    "english": "Oman"
+  },
+  {
+    "code": "NL",
+    "spanish": "Países Bajos",
+    "english": "Netherlands"
+  },
+  {
+    "code": "PK",
+    "spanish": "Pakistán",
+    "english": "Pakistan"
+  },
+  {
+    "code": "PW",
+    "spanish": "Palaos",
+    "english": "Palau"
+  },
+  {
+    "code": "PA",
+    "spanish": "Panamá",
+    "english": "Panama"
+  },
+  {
+    "code": "PG",
+    "spanish": "Papúa Nueva Guinea",
+    "english": "Papua New Guinea"
+  },
+  {
+    "code": "PY",
+    "spanish": "Paraguay",
+    "english": "Paraguay"
+  },
+  {
+    "code": "PE",
+    "spanish": "Perú",
+    "english": "Peru"
+  },
+  {
+    "code": "PL",
+    "spanish": "Polonia",
+    "english": "Poland"
+  },
+  {
+    "code": "PT",
+    "spanish": "Portugal",
+    "english": "Portugal"
+  },
+  {
+    "code": "QA",
+    "spanish": "Qatar",
+    "english": "Qatar"
+  },
+  {
+    "code": "GB",
+    "spanish": "Reino Unido",
+    "english": "United Kingdom"
+  },
+  {
+    "code": "CF",
+    "spanish": "República Centroafricana",
+    "english": "Central African Republic"
+  },
+  {
+    "code": "CZ",
+    "spanish": "República Checa",
+    "english": "Czech Republic"
+  },
+  {
+    "code": "CD",
+    "spanish": "República Democrática del Congo",
+    "english": "Democratic Republic of the Congo"
+  },
+  {
+    "code": "DO",
+    "spanish": "República Dominicana",
+    "english": "Dominican Republic"
+  },
+  {
+    "code": "RO",
+    "spanish": "Rumania",
+    "english": "Romania"
+  },
+  {
+    "code": "RW",
+    "spanish": "Ruanda",
+    "english": "Rwanda"
+  },
+  {
+    "code": "RU",
+    "spanish": "Rusia",
+    "english": "Russia"
+  },
+  {
+    "code": "WS",
+    "spanish": "Samoa",
+    "english": "Samoa"
+  },
+  {
+    "code": "KN",
+    "spanish": "San Cristóbal y Nieves",
+    "english": "Saint Kitts and Nevis"
+  },
+  {
+    "code": "SM",
+    "spanish": "San Marino",
+    "english": "San Marino"
+  },
+  {
+    "code": "VC",
+    "spanish": "San Vicente y las Granadinas",
+    "english": "Saint Vincent and the Grenadines"
+  },
+  {
+    "code": "LC",
+    "spanish": "Santa Lucía",
+    "english": "Saint Lucia"
+  },
+  {
+    "code": "ST",
+    "spanish": "Santo Tomé y Príncipe",
+    "english": "Sao Tome and Principe"
+  },
+  {
+    "code": "SN",
+    "spanish": "Senegal",
+    "english": "Senegal"
+  },
+  {
+    "code": "RS",
+    "spanish": "Serbia",
+    "english": "Serbia"
+  },
+  {
+    "code": "SC",
+    "spanish": "Seychelles",
+    "english": "Seychelles"
+  },
+  {
+    "code": "SL",
+    "spanish": "Sierra Leona",
+    "english": "Sierra Leone"
+  },
+  {
+    "code": "SG",
+    "spanish": "Singapur",
+    "english": "Singapore"
+  },
+  {
+    "code": "SY",
+    "spanish": "Siria",
+    "english": "Syria"
+  },
+  {
+    "code": "SO",
+    "spanish": "Somalia",
+    "english": "Somalia"
+  },
+  {
+    "code": "LK",
+    "spanish": "Sri Lanka",
+    "english": "Sri Lanka"
+  },
+  {
+    "code": "SZ",
+    "spanish": "Suazilandia",
+    "english": "Eswatini"
+  },
+  {
+    "code": "ZA",
+    "spanish": "Sudáfrica",
+    "english": "South Africa"
+  },
+  {
+    "code": "SD",
+    "spanish": "Sudán",
+    "english": "Sudan"
+  },
+  {
+    "code": "SS",
+    "spanish": "Sudán del Sur",
+    "english": "South Sudan"
+  },
+  {
+    "code": "SE",
+    "spanish": "Suecia",
+    "english": "Sweden"
+  },
+  {
+    "code": "CH",
+    "spanish": "Suiza",
+    "english": "Switzerland"
+  },
+  {
+    "code": "SR",
+    "spanish": "Surinam",
+    "english": "Suriname"
+  },
+  {
+    "code": "TH",
+    "spanish": "Tailandia",
+    "english": "Thailand"
+  },
+  {
+    "code": "TZ",
+    "spanish": "Tanzania",
+    "english": "Tanzania"
+  },
+  {
+    "code": "TJ",
+    "spanish": "Tayikistán",
+    "english": "Tajikistan"
+  },
+  {
+    "code": "TL",
+    "spanish": "Timor Oriental",
+    "english": "East Timor"
+  },
+  {
+    "code": "TG",
+    "spanish": "Togo",
+    "english": "Togo"
+  },
+  {
+    "code": "TO",
+    "spanish": "Tonga",
+    "english": "Tonga"
+  },
+  {
+    "code": "TT",
+    "spanish": "Trinidad y Tobago",
+    "english": "Trinidad and Tobago"
+  },
+  {
+    "code": "TN",
+    "spanish": "Túnez",
+    "english": "Tunisia"
+  },
+  {
+    "code": "TM",
+    "spanish": "Turkmenistán",
+    "english": "Turkmenistan"
+  },
+  {
+    "code": "TR",
+    "spanish": "Turquía",
+    "english": "Turkey"
+  },
+  {
+    "code": "TV",
+    "spanish": "Tuvalu",
+    "english": "Tuvalu"
+  },
+  {
+    "code": "UA",
+    "spanish": "Ucrania",
+    "english": "Ukraine"
+  },
+  {
+    "code": "UG",
+    "spanish": "Uganda",
+    "english": "Uganda"
+  },
+  {
+    "code": "UY",
+    "spanish": "Uruguay",
+    "english": "Uruguay"
+  },
+  {
+    "code": "UZ",
+    "spanish": "Uzbekistán",
+    "english": "Uzbekistan"
+  },
+  {
+    "code": "VU",
+    "spanish": "Vanuatu",
+    "english": "Vanuatu"
+  },
+  {
+    "code": "VA",
+    "spanish": "Ciudad del Vaticano",
+    "english": "Vatican City"
+  },
+  {
+    "code": "VE",
+    "spanish": "Venezuela",
+    "english": "Venezuela"
+  },
+  {
+    "code": "VN",
+    "spanish": "Vietnam",
+    "english": "Vietnam"
+  },
+  {
+    "code": "YE",
+    "spanish": "Yemen",
+    "english": "Yemen"
+  },
+  {
+    "code": "DJ",
+    "spanish": "Yibuti",
+    "english": "Djibouti"
+  },
+  {
+    "code": "ZM",
+    "spanish": "Zambia",
+    "english": "Zambia"
+  },
+  {
+    "code": "ZW",
+    "spanish": "Zimbabue",
+    "english": "Zimbabwe"
+  }
+]

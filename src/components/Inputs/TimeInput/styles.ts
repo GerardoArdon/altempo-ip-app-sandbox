@@ -1,0 +1,1 @@
+export default 'w-fit flex flex-col text-sm'

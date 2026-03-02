@@ -1,0 +1,72 @@
+{
+  "progress": "Paso {{current}} de {{total}}",
+  "steps": {
+    "overall_rating": "Calificación",
+    "comment": "Comentario",
+    "operational": "Servicio",
+    "audience": "Público",
+    "incidents": "Incidentes",
+    "recommendation": "Recomendar"
+  },
+  "buttons": {
+    "continue": "Continuar",
+    "back": "Volver",
+    "skip": "Omitir",
+    "finish": "Finalizar evaluación",
+    "sending": "Enviando..."
+  },
+  "overall": {
+    "title": "Califica {{name}}",
+    "subtitle": "Tu feedback nos ayuda a mejorar la experiencia y a recomendar a los mejores talentos para futuros eventos.",
+    "question": "¿Cómo fue tu experiencia general con {{provider}}?",
+    "helper": "1 = Muy mala · 5 = Excelente"
+  },
+  "comment": {
+    "title": "Cuéntanos más",
+    "subtitle": "Comparte detalles sobre tu experiencia (opcional pero recomendado)",
+    "label": "Cuéntanos más sobre tu experiencia",
+    "placeholder": "¿Qué fue lo mejor del servicio? ¿Hubo algo que podría mejorar?",
+    "hint": "Este comentario puede mostrarse públicamente (moderado)"
+  },
+  "operational": {
+    "title": "Evaluación del servicio",
+    "subtitle": "Califica aspectos clave del servicio recibido",
+    "hint": "Esta evaluación es confidencial y nos ayuda a mejorar",
+    "items": {
+      "service_as_agreed": "El servicio ofrecido fue el acordado",
+      "on_time": "Llegó a tiempo al evento",
+      "musical_quality": "La calidad musical fue adecuada",
+      "professional_attitude": "La actitud fue profesional",
+      "equipment_handling": "El manejo de instrumentos / equipo fue correcto"
+    }
+  },
+  "audience": {
+    "title": "Satisfacción del público",
+    "subtitle": "Ayúdanos a entender cómo reaccionaron los asistentes",
+    "question": "¿Cómo reaccionaron los asistentes?",
+    "reactions": {
+      "excellent": "Excelente",
+      "good": "Buena",
+      "neutral": "Neutral",
+      "bad": "Mala"
+    }
+  },
+  "incidents": {
+    "title": "Incidentes",
+    "subtitle": "Cuéntanos si hubo algún inconveniente relevante",
+    "question": "¿Hubo algún inconveniente relevante?",
+    "describe_label": "Describe brevemente el incidente",
+    "describe_placeholder": "Retraso, cambio de lineup, problemas técnicos, actitud, etc."
+  },
+  "recommendation": {
+    "title": "Recomendación futura",
+    "subtitle": "Tu opinión ayuda a mejorar nuestro sistema de recomendaciones",
+    "question": "¿Volverías a contratar a {{provider}}?",
+    "options": {
+      "yes": "Sí",
+      "maybe": "Tal vez",
+      "no": "No"
+    },
+    "helper": "Este feedback es confidencial y nos ayuda a mejorar la calidad de la plataforma."
+  }
+}

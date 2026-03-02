@@ -1,0 +1,25 @@
+{
+    "checkoutSummary": "Checkout Summary",
+    "subtotal": "Subtotal",
+    "scoutingPrice": "Scouting Price",
+    "musicianPrice": "Musician Price",
+    "musicianSuggested": "Musician Suggested",
+    "platformFee": "Platform Fee",
+    "tax": "Tax",
+    "discount": "Discount",
+    "total": "Total",
+    "status": "Status",
+    "provider": "Provider",
+    "title": "Payment",
+    "form": {
+        "cardNumber": "Card Number",
+        "nameOnCard": "Name on Card",
+        "expirationDate": "Expiration Date",
+        "cvc": "CVC",
+        "completePayment": "Complete Payment"
+    },
+    "success": {
+        "title": "Payment Completed!",
+        "message": "Your payment has been successfully processed."
+    }
+}

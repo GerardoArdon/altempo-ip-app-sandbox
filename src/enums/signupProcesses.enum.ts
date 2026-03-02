@@ -1,0 +1,10 @@
+export enum SignupProcesses {
+  ACCOUNT_TYPE = 'ACCOUNT_TYPE',
+  SIGNUP_FORM = 'SIGNUP_FORM'
+}
+
+export enum SignupClientProcesses {
+  ACCOUNT_TYPE_CLIENT = 'ACCOUNT_TYPE_CLIENT',
+  USER_TYPE_CLIENT = 'USER_TYPE_CLIENT',
+  TROUBLE_CLIENT = 'TROUBLE_CLIENT'
+}

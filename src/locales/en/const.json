@@ -1,0 +1,42 @@
+{
+  "estimated_capacity": {
+    "Less_than_50": "Less than 50",
+    "50_and_100": "Between 50 and 100",
+    "100_and_300": "Between 100 and 300",
+    "300_and_500": "Between 300 and 500",
+    "more_than_500": "More than 500"
+  },
+  "sound_setup": {
+    "own_equipment": "We have our own equipment",
+    "musician_provided_equipment": "Sound equipment will be available at the venue",
+    "advice_needed": "We are not sure, we need advice"
+  },
+  "event_duration": {
+    "one_hour": "1 - 2 hours",
+    "one_and_two_hours": "3 - 4 hours",
+    "three_and_four_hours": "More than 4 hours"
+  },
+  "venue_type": {
+    "outdoor": "Outdoor",
+    "indoor": "Indoor"
+  },
+  "sound_restriction": {
+    "true": "Yes",
+    "false": "No"
+  },
+  "order_status_step": {
+    "CONCEPT_DEFINED": "Conceptualization",
+    "MUSICIANS_SELECTED": "Musicians selected",
+    "SCOUTING_INITIATED": "Scouting initiated",
+    "LOGISTICS_PROPOSAL_SENT": "Logistics proposal sent",
+    "LOGISTICS_PROPOSAL_ACCEPTED": "Logistics proposal approved",
+    "LOGISTICS_PROPOSAL_REJECTED": "Logistics proposal rejected",
+    "ORDER_CONFIRMED": "Order confirmed",
+    "CHECKLIST_IN_PROGRESS": "Checklist in progress",
+    "EVENT_EXECUTING": "Event in progress",
+    "ORDER_COMPLETED": "Event completed",
+    "ORDER_CANCELLED": "Order cancelled",
+    "POST_EVENT_FEEDBACK_PENDING": "Feedback pending",
+    "POST_EVENT_FEEDBACK_RECEIVED": "Feedback received"
+  }
+}

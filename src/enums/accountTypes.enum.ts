@@ -1,0 +1,5 @@
+export enum AccountTypes {
+  STUDENT = 'STUDENT',
+  TALENT_HUNTER = 'TALENT_HUNTER',
+  MUSICIAN = 'MUSICIAN'
+}

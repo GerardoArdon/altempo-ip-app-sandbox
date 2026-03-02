@@ -1,0 +1,22 @@
+[
+  {
+    "code": "SOCIAL",
+    "spanish": "Redes sociales",
+    "english": "Social media"
+  },
+  {
+    "code": "ARTIST",
+    "spanish": "Recomendación de otro artista",
+    "english": "Artist recommendation"
+  },
+  {
+    "code": "EVENTS",
+    "spanish": "Eventos o festivales de música",
+    "english": "Music events or festivals"
+  },
+  {
+    "code": "OTHER",
+    "spanish": "Otro",
+    "english": "Other"
+  }
+]

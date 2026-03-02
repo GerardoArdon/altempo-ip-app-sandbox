@@ -1,0 +1,42 @@
+[
+  {
+    "code": "CIS-M",
+    "spanish": "Hombre cisgénero",
+    "english": "Cisgender male"
+  },
+  {
+    "code": "CIS-F",
+    "spanish": "Mujer cisgénero",
+    "english": "Cisgender female"
+  },
+  {
+    "code": "TRANS-M",
+    "spanish": "Hombre transgénero",
+    "english": "Transgender male"
+  },
+  {
+    "code": "TRANS-F",
+    "spanish": "Mujer transgénero",
+    "english": "Transgender female"
+  },
+  {
+    "code": "NB",
+    "spanish": "No binario",
+    "english": "Non-binary"
+  },
+  {
+    "code": "GF",
+    "spanish": "Género fluido",
+    "english": "Gender fluid"
+  },
+  {
+    "code": "AGENDER",
+    "spanish": "Agénero",
+    "english": "Agender"
+  },
+  {
+    "code": "OTHER",
+    "spanish": "Otro",
+    "english": "Other"
+  }
+]

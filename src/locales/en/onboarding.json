@@ -1,0 +1,34 @@
+{
+  "steps": {
+    "profile": {
+      "name": "Complete your profile",
+      "description": "Add your personal and professional information"
+    },
+    "instruments": {
+      "name": "Select your technical equipment",
+      "description": "Indicate the equipment you have available to offer your services"
+    },
+    "services": {
+      "name": "Define your services",
+      "description": "Set up the services you offer as a musician"
+    },
+    "availability": {
+      "name": "Configure your availability",
+      "description": "Set your schedule and availability for events"
+    }
+  },
+  "messages": {
+    "stepCompleted": "Excellent! You have completed \"{{stepName}}\". Do you want to continue with \"{{nextStepName}}\"?"
+  },
+  "buttons": {
+    "complete": "Complete",
+    "completed": "Completed",
+    "locked": "Locked"
+  },
+  "icons": {
+    "profile": "user",
+    "instruments": "music",
+    "services": "briefcase",
+    "availability": "calendar"
+  }
+}

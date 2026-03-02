@@ -1,0 +1,25 @@
+{
+    "checkoutSummary": "Resumen del Checkout",
+    "subtotal": "Subtotal",
+    "scoutingPrice": "Precio de scouting",
+    "musicianPrice": "Precio de músicos",
+    "musicianSuggested": "Músico sugerido",
+    "platformFee": "Tarifa de plataforma",
+    "tax": "Impuestos",
+    "discount": "Descuento",
+    "total": "Total",
+    "status": "Estado",
+    "provider": "Proveedor",
+    "title": "Pago",
+    "form": {
+        "cardNumber": "Número de tarjeta",
+        "nameOnCard": "Nombre en la tarjeta",
+        "expirationDate": "Fecha de expiración",
+        "cvc": "CVC",
+        "completePayment": "Completar pago"
+    },
+    "success": {
+        "title": "¡Pago completado!",
+        "message": "Tu pago se ha procesado correctamente."
+    }
+}

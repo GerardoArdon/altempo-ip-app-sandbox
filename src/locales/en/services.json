@@ -1,0 +1,612 @@
+{
+  "serviceDisplay": {
+    "title": {
+      "myServices": "My Services",
+      "servicesOf": "Services by {{name}}"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "count": {
+      "noServices": "You don't have any published services yet",
+      "noServicesPublic": "This musician has no available services",
+      "service_one": "{{count}} service",
+      "service_other": "{{count}} services",
+      "available_one": "available",
+      "available_other": "available"
+    },
+    "preview": {
+      "description": "Preview of how users see your services. Inactive services are shown with a gray badge."
+    },
+    "buttons": {
+      "back": "Back",
+      "createService": "Create Service",
+      "viewMore": "View more",
+      "notAvailable": "Not available"
+    },
+    "card": {
+      "service": "Service:",
+      "specialty": "Specialty:",
+      "defaultDescription": "We offer a professional musical experience tailored to your specific needs.",
+      "priceOnRequest": "Price on request",
+      "currency": "Currency:",
+      "hours": "hour(s)",
+      "minutes": "min",
+      "untitledService": "Untitled Service",
+      "defaultCategory": "Category",
+      "inProgress": "Service in progress",
+      "completed": "Service completed"
+    },
+    "empty": {
+      "title": "You don't have any services yet",
+      "titlePublic": "No services available",
+      "description": "Start by adding your first service. You can choose from our templates or create a custom service from scratch.",
+      "descriptionPublic": "This musician has no services available at this time.",
+      "createFirstService": "Create My First Service"
+    },
+    "loading": {
+      "title": "Loading services..."
+    },
+    "errors": {
+      "title": "Error loading services",
+      "noProjectSpecified": "No music project specified",
+      "couldNotLoad": "Could not load services",
+      "genericError": "Error loading services"
+    }
+  },
+  "page": {
+    "title": "Your services",
+    "description": "Manage the services you will be providing on our platform.",
+    "loading": "Loading services...",
+    "errors": {
+      "title": "Error loading services"
+    },
+    "stats": {
+      "activeServices": "Active Services",
+      "inactiveServices": "Inactive Services",
+      "mostCommonCategory": "Most common category",
+      "none": "None"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "registered": {
+      "title": "Registered services",
+      "description": "Add the services you will be sharing on Altempo so they can be presented to the entire audience"
+    },
+    "buttons": {
+      "newService": "New service",
+      "createFirstService": "Create my first service"
+    },
+    "empty": {
+      "title": "You have no registered services",
+      "description": "Start by creating your first service to showcase your musical skills."
+    },
+    "table": {
+      "headers": {
+        "serviceName": "Service name",
+        "category": "Category",
+        "specificService": "Specific service",
+        "status": "Status",
+        "registrationDate": "Registration date",
+        "actions": "Actions"
+      },
+      "actions": {
+        "edit": "Edit service",
+        "delete": "Delete service",
+        "confirmDelete": "Are you sure you want to delete the service \"{{serviceName}}\"?",
+        "deleteError": "Error deleting service. Please try again.",
+        "toggleError": "Error updating service status. Please try again."
+      }
+    }
+  },
+  "form": {
+    "container": {
+      "title": {
+        "edit": "Edit Service",
+        "create": "Service Management"
+      },
+      "description": {
+        "edit": "Modify your service details.",
+        "create": "Create and manage your services. {{completed}} of {{total}} services completed."
+      },
+      "buttons": {
+        "creating": "Creating...",
+        "updating": "Updating...",
+        "createServices": "Create services ({{count}})",
+        "updateService": "Update service",
+        "editServices": "Edit Services",
+        "preview": "Preview",
+        "closeError": "Close"
+      },
+      "errors": {
+        "title": "Error creating services"
+      },
+      "empty": {
+        "title": "You don't have any services yet",
+        "description": "Start by adding your first service. You can choose from our templates or create a custom service from scratch."
+      },
+      "preview": {
+        "title": "Preview Mode",
+        "description": "This is how users will be able to view your services from your profile"
+      },
+      "alerts": {
+        "noCompletedServices": "There are no completed services to create. Please complete at least one service.",
+        "servicesCreated": "✅ {{count}} services created successfully! The services have been saved to your profile.",
+        "completeFields": "Please complete all required fields before saving.",
+        "serviceUpdated": "✅ Service updated successfully!",
+        "updateError": "Error updating service. Please try again."
+      }
+    }
+  },
+  "templateSelector": {
+    "addNewService": "Add New Service",
+    "chooseTemplateOrStartFromScratch": "Choose a template or start from scratch",
+    "chooseStartingPoint": "Choose a Starting Point",
+    "startFromScratch": "Start from Scratch",
+    "createCustomService": "Create a custom service without predefined fields",
+    "orChooseTemplate": "Or choose a template:"
+  },
+  "templates": {
+    "guitar-lessons-basic": {
+      "name": "Basic Guitar Lessons",
+      "description": "Individual guitar lessons for beginners",
+      "title": "Beginner Guitar Lessons",
+      "serviceDescription": "Learn guitar fundamentals with personalized instruction"
+    },
+    "piano-lessons-classical": {
+      "name": "Classical Piano Lessons",
+      "description": "Traditional piano instruction with classical repertoire",
+      "title": "Classical Piano Lessons",
+      "serviceDescription": "Master classical piano technique and repertoire"
+    },
+    "electronic-music-production": {
+      "name": "Electronic Music Production",
+      "description": "Learn to create electronic music from scratch",
+      "title": "Electronic Music Production Course",
+      "serviceDescription": "Complete course in electronic music creation and production"
+    },
+    "vocal-coaching-basic": {
+      "name": "Vocal Training",
+      "description": "Improve your vocal technique and performance",
+      "title": "Professional Vocal Training",
+      "serviceDescription": "Develop your voice with professional vocal techniques"
+    },
+    "mixing-mastering-service": {
+      "name": "Professional Mixing & Mastering",
+      "description": "High-quality mixing and mastering services",
+      "title": "Professional Mixing & Mastering",
+      "serviceDescription": "Transform your recordings with professional mixing and mastering"
+    },
+    "music-theory-fundamentals": {
+      "name": "Music Theory Fundamentals",
+      "description": "Learn the basic building blocks of music theory",
+      "title": "Music Theory Fundamentals",
+      "serviceDescription": "Complete introduction to music theory concepts"
+    }
+  },
+  "fields": {
+    "common": {
+      "basicInfo": "Basic Information",
+      "serviceType": "Service Type",
+      "serviceCategory": "Service Category",
+      "selectCategory": "Select a category",
+      "serviceTitle": "Service Title",
+      "serviceTitlePlaceholder": "e.g., Professional Guitar Lessons",
+      "serviceDescription": "Service Description",
+      "serviceDescriptionPlaceholder": "Describe your service in detail. What makes it unique? What can clients expect?",
+      "charactersCount": "{{count}} characters (recommended: at least 50)",
+      "pricing": "Pricing",
+      "price": "Price",
+      "currency": "Currency"
+    },
+    "teaching": {
+      "title": "Teaching Details",
+      "instrument": "Instrument",
+      "selectInstrument": "Select an instrument",
+      "sessionDuration": "Session Duration (minutes)",
+      "maxGroupSize": "Maximum Group Size",
+      "materialsIncluded": "Learning materials included",
+      "skillLevelsTaught": "Skill Levels Taught",
+      "teachingModes": "Teaching Modes",
+      "curriculum": "Curriculum & Teaching Approach",
+      "curriculumPlaceholder": "Describe your teaching methodology, curriculum and what students can expect to learn..."
+    },
+    "recording": {
+      "title": "Recording Details",
+      "studioLocation": "Studio Location",
+      "studioLocationPlaceholder": "e.g., Professional Recording Studio, Home Studio, Mobile Recording",
+      "hourlyRate": "Hourly Rate",
+      "servicesOffered": "Services Offered",
+      "tracking": "Tracking/Recording",
+      "mixing": "Mixing",
+      "mastering": "Mastering",
+      "equipment": "Equipment & Software",
+      "equipmentPlaceholder": "Add equipment (e.g., Pro Tools, SSL Console)",
+      "addButton": "Add",
+      "genresSpecialized": "Genres Specialized In"
+    },
+    "performance": {
+      "title": "Performance Details",
+      "duration": "Typical Performance Duration (minutes)",
+      "numberOfPerformers": "Number of Performers",
+      "maxTravelDistance": "Maximum Travel Distance (miles)",
+      "technicalRequirements": "Technical Requirements",
+      "soundSystemRequired": "Sound system required",
+      "lightingRequired": "Special lighting required",
+      "stageRequirements": "Stage & Venue Requirements",
+      "stageRequirementsPlaceholder": "Describe your stage requirements, power needs, space requirements, etc.",
+      "performanceGenres": "Performance Genres"
+    },
+    "options": {
+      "serviceTypes": {
+        "teaching": "Teaching and Classes",
+        "recording": "Recording and Production",
+        "performance": "Live Performance",
+        "composition": "Composition and Songwriting",
+        "mixing": "Mixing and Mastering"
+      },
+      "instruments": {
+        "Guitarra": "Guitar",
+        "Piano": "Piano",
+        "Batería": "Drums",
+        "Bajo": "Bass",
+        "Violín": "Violin",
+        "Saxofón": "Saxophone",
+        "Trompeta": "Trumpet",
+        "Flauta": "Flute",
+        "Clarinete": "Clarinet",
+        "Voz": "Voice",
+        "Ukelele": "Ukulele",
+        "Violonchelo": "Cello",
+        "Viola": "Viola",
+        "Trombón": "Trombone",
+        "Trompa": "Horn",
+        "Oboe": "Oboe",
+        "Fagot": "Bassoon",
+        "Arpa": "Harp",
+        "Mandolina": "Mandolin",
+        "Banjo": "Banjo"
+      },
+      "skillLevels": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "professional": "Professional"
+      },
+      "teachingModes": {
+        "online": "Online",
+        "in-person": "In-Person",
+        "hybrid": "Hybrid"
+      },
+      "genres": {
+        "Rock": "Rock",
+        "Pop": "Pop",
+        "Jazz": "Jazz",
+        "Clásica": "Classical",
+        "Blues": "Blues",
+        "Country": "Country",
+        "Electrónica": "Electronic",
+        "Hip-Hop": "Hip-Hop",
+        "R&B": "R&B",
+        "Folk": "Folk",
+        "Reggae": "Reggae",
+        "Punk": "Punk",
+        "Metal": "Metal",
+        "Alternativa": "Alternative",
+        "Indie": "Indie",
+        "Funk": "Funk",
+        "Soul": "Soul",
+        "Gospel": "Gospel",
+        "Latina": "Latin",
+        "Música del Mundo": "World Music"
+      },
+      "durations": {
+        "30": "30 minutes",
+        "45": "45 minutes",
+        "60": "1 hour",
+        "90": "1.5 hours",
+        "120": "2 hours",
+        "180": "3 hours",
+        "240": "4 hours",
+        "300": "5+ hours"
+      }
+    }
+  },
+  "formV2": {
+    "common": {
+      "projectIndividual": "Individual Project",
+      "projectGroup": "Group Project",
+      "projectValidationError": "Error determining project validations.",
+      "basicInfo": "Basic Information",
+      "serviceCategory": "Service Category",
+      "serviceCategoryHelper": "Select the main category of your service",
+      "serviceElement": "Service Element",
+      "serviceElementHelper": "Choose the specific service element",
+      "noServiceElementsAvailable": "No service elements available",
+      "individualProjectRestriction": "As an individual project, you don't have access to group services in this category. Select a different category.",
+      "groupProjectRestriction": "As a group project, you don't have access to solo services in this category.",
+      "cannotDetermineServices": "Cannot determine available services for your project type.",
+      "serviceType": "Service Type",
+      "serviceTypeHelper": "Select the specific type of service you offer",
+      "noDynamicGroupsAvailable": "No dynamic groups available",
+      "projectMemberCount": "Your project has {{count}} member.",
+      "projectMemberCount_other": "Your project has {{count}} members.",
+      "needMoreMembers": "To access dynamic groups you need at least 2 members in your project.",
+      "inviteMoreMembers": "Invite more members to your project",
+      "serviceTitle": "Service Title",
+      "serviceTitlePlaceholder": "e.g., Professional Guitar Lessons",
+      "serviceTitleHelper": "Give your service a clear and descriptive title",
+      "serviceDescription": "Service Description",
+      "serviceDescriptionPlaceholder": "Describe your service in detail. What makes it unique? What can clients expect?",
+      "serviceDescriptionHelper": "Describe your service in detail to attract clients",
+      "serviceDetails": "Service Details"
+    },
+    "serviceCard": {
+      "confirmDelete": "Are you sure you want to delete this service?",
+      "uncategorizedService": "Uncategorized Service",
+      "serviceNumber": "Service {{number}}",
+      "collapse": "Collapse",
+      "expand": "Expand",
+      "deleteService": "Delete Service",
+      "pleaseFixErrors": "Please fix these errors in the form:",
+      "suggestions": "Suggestions:"
+    },
+    "pricing": {
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "hour": "hour",
+      "hours_plural": "hours",
+      "minute": "minute",
+      "minutes_plural": "minutes",
+      "instructions": "Here you can define special prices for different durations. If you don't add intervals, your base hourly rate will be used.",
+      "pricingTable": "Pricing Table",
+      "duration": "Duration",
+      "unit": "Unit",
+      "totalPrice": "Total Price",
+      "actions": "Actions",
+      "base": "Base",
+      "deleteInterval": "Delete interval",
+      "lowerPriceWarning": "It seems that {{current}} costs less per unit of time than {{previous}}. Is this correct?",
+      "duplicateDurationsError": "You have duplicate durations. Please review your intervals.",
+      "addInterval": "Add Interval",
+      "pricePreview": "Price Preview",
+      "addPricesToPreview": "Add prices to see the preview"
+    },
+    "instruments": {
+      "noInstrumentsInInventory": "No instruments in inventory",
+      "addInstrumentsMessage": "To offer services with instruments, you must first add instruments to your inventory.",
+      "goToInventory": "Go to Instrument Inventory",
+      "instruments": "instruments",
+      "instrumentSelection": "Instrument Selection",
+      "selectIndividual": "Select individual instruments",
+      "useCompleteSet": "Use a complete instrument set",
+      "availableInstruments": "Available Instruments",
+      "selectInstrumentsHelper": "Select the instruments you will use in this service",
+      "instrumentSet": "Instrument Set",
+      "selectSetHelper": "Select a complete set of instruments for this service",
+      "instrumentsInSet": "Instruments included in this set:",
+      "errorLoading": "Error loading instruments:"
+    },
+    "validation": {
+      "titleRequired": "Service title is required",
+      "categoryRequired": "Service category is required",
+      "serviceItemRequired": "Service type is required",
+      "subServiceRequired": "Service subtype is required",
+      "pricePositive": "Price must be a positive number",
+      "attributeRequired": "{{name}} is required",
+      "numberInvalid": "{{name}} must be a valid number",
+      "numberMin": "{{name}} must be at least {{min}}",
+      "numberMax": "{{name}} must be at most {{max}}",
+      "textInvalid": "{{name}} must be text",
+      "textMinLength": "{{name}} should have at least {{minLength}} characters",
+      "textMaxLength": "{{name}} must have no more than {{maxLength}} characters",
+      "invalidFormat": "The format of {{name}} is invalid",
+      "emailInvalid": "{{name}} must be a valid email address",
+      "selectInvalid": "{{name}} contains an invalid selection",
+      "multiselectInvalid": "{{name}} must be a list of selections",
+      "multiselectInvalidValues": "{{name}} contains invalid selections: {{values}}",
+      "priceTooLow": "Consider if this price adequately reflects the value of your service",
+      "descriptionTooShort": "A more detailed description can help attract clients"
+    },
+    "constraints": {
+      "noProjectType": "Could not determine the type of music project.",
+      "individualRestriction": "As an individual project, you can only access soloist services.",
+      "groupAccess": "As a group project with {{count}} member, you can access group services. For dynamic groups, only the options corresponding to your member count will be shown.",
+      "groupAccess_plural": "As a group project with {{count}} members, you can access group services. For dynamic groups, only the options corresponding to your member count will be shown."
+    }
+  },
+  "newService": {
+    "backButton": "Back to services",
+    "title": "New Service",
+    "description": "Create and manage your professional services. Use our predefined templates or create custom services from scratch."
+  },
+  "taxonomy": {
+    "categories": {
+      "learning": "Learning",
+      "events_ambience": "Events & Ambience",
+      "musical_marketing": "Musical Marketing",
+      "music_therapy": "Music Therapy"
+    },
+    "services": {
+      "musical_instrument_singing_development": "Instruments & Singing",
+      "musical_instrument": "Musical Instrument",
+      "singing": "Singing",
+      "electronic_music_creation": "Electronic Music",
+      "electronic_music_production": "Electronic Music Production",
+      "electronic_music_improvisation_live": "Electronic Music Improvisation Live",
+      "electronic_music_genres_styles": "Electronic Music Genres & Styles",
+      "musical_production": "Musical Production",
+      "studio_recording": "Studio Recording",
+      "mixing_mastering": "Mixing & Mastering",
+      "genre_specific_production": "Genre-Specific Production",
+      "composition_arrangements": "Composition & Arrangements",
+      "instrumental_composition": "Instrumental Composition",
+      "vocal_composition": "Vocal Composition",
+      "musical_arrangements": "Musical Arrangements",
+      "soundtrack_composition": "Soundtrack Composition",
+      "music_theory_ear_training": "Music Theory & Ear Training",
+      "music_theory": "Music Theory",
+      "rhythmic_melodic_reading": "Rhythmic & Melodic Reading",
+      "ear_training": "Ear Training",
+      "ensembles_chamber_music": "Ensembles & Chamber Music",
+      "chamber_ensembles": "Chamber Ensembles",
+      "vocal_ensembles": "Vocal Ensembles",
+      "mixed_ensembles": "Mixed Ensembles",
+      "specialized_vocal_interpretation": "Specialized Vocal Interpretation",
+      "opera_art_song": "Opera & Art Song",
+      "musical_theatre": "Musical Theatre",
+      "contemporary_popular_singing": "Contemporary & Popular Singing",
+      "innovative_teaching_methodologies": "Innovative Teaching Methodologies",
+      "child_music_pedagogy": "Child Music Pedagogy",
+      "music_educational_therapy": "Music Educational Therapy",
+      "technology_in_music_education": "Technology in Music Education",
+      "masterclasses": "Masterclasses",
+      "instrumental_masterclasses": "Instrumental Masterclasses",
+      "vocal_masterclasses": "Vocal Masterclasses",
+      "composition_masterclasses": "Composition Masterclasses",
+      "conducting_masterclasses": "Conducting Masterclasses",
+      "live_performances_ambience_soloists": "Live Performances - Soloists",
+      "instrumental_soloist": "Instrumental Soloist",
+      "vocal_instrumental_soloist": "Vocal-Instrumental Soloist",
+      "vocal_soloist": "Vocal Soloist",
+      "dj_music_producer": "DJ / Music Producer",
+      "live_performances_ambience_dynamic_groups": "Live Performances - Dynamic Groups",
+      "duo": "Duo",
+      "trio": "Trio",
+      "quartet": "Quartet",
+      "quintet": "Quintet",
+      "sextet": "Sextet",
+      "seven_musicians": "Seven Musicians",
+      "eight_musicians": "Eight Musicians",
+      "nine_musicians": "Nine Musicians",
+      "ten_musicians": "Ten Musicians",
+      "live_performances_ambience_specialized_groups": "Live Performances - Specialized Groups",
+      "batucada": "Batucada",
+      "mariachi_group": "Mariachi Group",
+      "symphony_orchestra": "Symphony Orchestra",
+      "chamber_orchestra": "Chamber Orchestra",
+      "symphonic_band": "Symphonic Band",
+      "marimba_ensemble": "Marimba Ensemble",
+      "small_choir": "Small Choir",
+      "medium_choir": "Medium Choir",
+      "large_choir": "Large Choir",
+      "string_quartet": "String Quartet",
+      "structured_duet": "Structured Duet",
+      "rock_band": "Rock Band",
+      "digital_music_marketing": "Digital Music Marketing",
+      "social_media_management": "Social Media Management",
+      "audiovisual_content_creation": "Audiovisual Content Creation",
+      "website_development": "Website Development",
+      "digital_advertising_campaigns": "Digital Advertising Campaigns",
+      "music_promotion_distribution": "Music Promotion & Distribution",
+      "digital_distribution": "Digital Distribution",
+      "radio_promotion": "Radio Promotion",
+      "press_public_relations": "Press & Public Relations",
+      "booking_event_management": "Booking & Event Management",
+      "clinical_music_therapy": "Clinical Music Therapy",
+      "individual_sessions": "Individual Sessions",
+      "group_sessions": "Group Sessions",
+      "family_therapy": "Family Therapy",
+      "music_therapy_assessment": "Music Therapy Assessment",
+      "educational_music_therapy": "Educational Music Therapy",
+      "special_needs_support": "Special Needs Support",
+      "cognitive_development": "Cognitive Development",
+      "social_skills_development": "Social Skills Development",
+      "sensory_integration": "Sensory Integration"
+    }
+  },
+  "attributes": {
+    "accompaniment": "Accompaniment",
+    "accompaniment_instrument": "Accompaniment Instrument",
+    "accompaniment_options": "Accompaniment Options",
+    "age_group": "Age Group",
+    "age_groups": "Age Groups",
+    "audiovisual_content_creation": "Audiovisual Content Creation",
+    "audiovisual_formats": "Audiovisual Formats",
+    "booking_event_management": "Booking & Event Management",
+    "chamber_types": "Chamber Types",
+    "cognitive_development": "Cognitive Development",
+    "composition_focus": "Composition Focus",
+    "composition_genres": "Composition Genres",
+    "conducting_specialties": "Conducting Specialties",
+    "configuration": "Configuration",
+    "contemporary_styles": "Contemporary Styles",
+    "digital_advertising_campaigns": "Digital Advertising Campaigns",
+    "digital_distribution": "Digital Distribution",
+    "digital_music_marketing": "Digital Music Marketing",
+    "digital_tools": "Digital Tools",
+    "dj_specialization": "DJ Specialization",
+    "duet_type": "Duet Type",
+    "ear_training_skills": "Ear Training Skills",
+    "eighth_member_role": "Eighth Member Role",
+    "electronic_genres": "Electronic Genres",
+    "ensemble_configuration": "Ensemble Configuration",
+    "ensemble_size": "Ensemble Size",
+    "ensemble_types": "Ensemble Types",
+    "equipment_included": "Equipment Included",
+    "event_type": "Event Type",
+    "family_therapy": "Family Therapy",
+    "fifth_member_role": "Fifth Member Role",
+    "first_member_role": "First Member Role",
+    "fourth_member_role": "Fourth Member Role",
+    "group_sessions": "Group Sessions",
+    "group_size": "Group Size",
+    "individual_sessions": "Individual Sessions",
+    "instrument_specialties": "Instrument Specialties",
+    "instrument_type": "Instrument Type",
+    "live_tools": "Live Tools",
+    "mariachi_size": "Mariachi Size",
+    "mastering_services": "Mastering Services",
+    "member_names": "Member Names",
+    "mixed_ensemble_types": "Mixed Ensemble Types",
+    "mixing_specialties": "Mixing Specialties",
+    "music_genres": "Music Genres",
+    "music_therapy_assessment": "Music Therapy Assessment",
+    "musical_genres": "Musical Genres",
+    "musical_style": "Musical Style",
+    "ninth_member_role": "Ninth Member Role",
+    "notation_types": "Notation Types",
+    "number_of_voices": "Number of Voices",
+    "operatic_techniques": "Operatic Techniques",
+    "orchestra_size": "Orchestra Size",
+    "orchestral_accompaniment": "Orchestral Accompaniment",
+    "performance_style": "Performance Style",
+    "press_public_relations": "Press & Public Relations",
+    "primary_software": "Primary Software",
+    "production_techniques": "Production Techniques",
+    "radio_promotion": "Radio Promotion",
+    "reading_levels": "Reading Levels",
+    "recording_techniques": "Recording Techniques",
+    "repertoire": "Repertoire",
+    "repertoire_focus": "Repertoire Focus",
+    "repertoire_language": "Repertoire Language",
+    "repertoire_periods": "Repertoire Periods",
+    "repertoire_scale": "Repertoire Scale",
+    "repertoire_style": "Repertoire Style",
+    "rock_subgenres": "Rock Subgenres",
+    "second_member_role": "Second Member Role",
+    "sensory_integration": "Sensory Integration",
+    "seventh_member_role": "Seventh Member Role",
+    "sixth_member_role": "Sixth Member Role",
+    "skill_levels": "Skill Levels",
+    "social_media_management": "Social Media Management",
+    "social_skills_development": "Social Skills Development",
+    "specialization": "Specialization",
+    "teaching_mode": "Teaching Mode",
+    "tenth_member_role": "Tenth Member Role",
+    "theatre_skills": "Theatre Skills",
+    "theory_topics": "Theory Topics",
+    "therapeutic_approaches": "Therapeutic Approaches",
+    "third_member_role": "Third Member Role",
+    "vocal_arrangement": "Vocal Arrangement",
+    "vocal_ensemble_size": "Vocal Ensemble Size",
+    "vocal_style": "Vocal Style",
+    "vocal_styles": "Vocal Styles",
+    "vocal_techniques": "Vocal Techniques",
+    "vocal_type": "Vocal Type",
+    "website_development": "Website Development"
+  }
+}

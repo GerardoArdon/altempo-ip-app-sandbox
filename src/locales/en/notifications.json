@@ -1,0 +1,155 @@
+{
+  "INVITE_BAND_MEMBER": {
+    "title": "Band Invitation",
+    "message": "{{owner_name}} invited you to join {{band_name}}",
+    "action": "View Invitation"
+  },
+  "INVITE_BAND_CONFIRMED": {
+    "title": "Invitation Accepted",
+    "message": "{{user_name}} accepted your invitation to {{band_name}}",
+    "action": "View Band"
+  },
+  "INVITE_BAND_DECLINED": {
+    "title": "Invitation Declined",
+    "message": "{{user_name}} declined your invitation to {{band_name}}",
+    "action": "View Details"
+  },
+  "VIDEO_APPROVED": {
+    "title": "Video Approved",
+    "message": "Your video has been approved by {{reviewer_name}}",
+    "action": "View Video"
+  },
+  "VIDEO_REJECTED": {
+    "title": "Video Rejected",
+    "message": "Your video was rejected by {{reviewer_name}}",
+    "action": "View Feedback"
+  },
+  "BRIEF_INITIATED": {
+    "title": "Complete Briefing",
+    "message": "Complete your briefing to get your ideal music plan",
+    "action": "Complete Now"
+  },
+  "BRIEF_VALIDATED": {
+    "title": "Briefing Validated",
+    "message": "Your briefing has been validated for order #{{order_number}}",
+    "action": "View Order"
+  },
+  "OBJECTIVE_SCORE_READY": {
+    "title": "Score Ready",
+    "message": "The objective score is ready for order #{{order_number}}",
+    "action": "View Score"
+  },
+  "PLAN_SONORO_CREATED": {
+    "title": "Sound Plan Created",
+    "message": "Your sound plan has been created for order #{{order_number}}",
+    "action": "View Plan"
+  },
+  "TALENT_RECOMMENDED": {
+    "title": "Musicians Found",
+    "message": "We found musicians for order #{{order_number}}",
+    "action": "View Musicians"
+  },
+  "SCOUTING_INITIATED": {
+    "title": "Scouting Started",
+    "message": "Scouting has started for order #{{order_number}}",
+    "action": "View Progress"
+  },
+  "STRATEGY_ADJUSTMENT_REQUESTED": {
+    "title": "Strategy Adjustment",
+    "message": "A strategy adjustment is required for order #{{order_number}}",
+    "action": "Adjust Strategy"
+  },
+  "TALENT_AVAILABILITY_CONFIRMED": {
+    "title": "Availability Confirmed",
+    "message": "Talent availability has been confirmed for order #{{order_number}}",
+    "action": "View Details"
+  },
+  "CONTINUOUS_PLAN_OFFERED": {
+    "title": "Continuous Plan Offered",
+    "message": "A continuous plan has been offered for order #{{order_number}}",
+    "action": "View Plan"
+  },
+  "MUSICIANS_CONFIRMED": {
+    "title": "Musicians Confirmed",
+    "message": "Musicians confirmed for order #{{order_number}}. Starting logistic scouting.",
+    "action": "View Scouting"
+  },
+  "CONTINGENCY_PLAN_READY": {
+    "title": "Contingency Plan Ready",
+    "message": "The contingency plan is ready for order #{{order_number}}",
+    "action": "View Plan"
+  },
+  "PROGRESS_TRACKING_ACTIVE": {
+    "title": "Track Progress",
+    "message": "Check the progress of your experience in real-time for order #{{order_number}}",
+    "action": "View Progress"
+  },
+  "EVENT_REMINDER_SENT": {
+    "title": "Event Starting Soon",
+    "message": "Your event is about to begin! Order #{{order_number}}",
+    "action": "View Details"
+  },
+  "POST_EVENT_SURVEY_SENT": {
+    "title": "Share Your Feedback",
+    "message": "We'd love to hear about your experience for order #{{order_number}}",
+    "action": "Send Feedback"
+  },
+  "EVENT_RESULTS_READY": {
+    "title": "Event Results",
+    "message": "The event results are ready for order #{{order_number}}",
+    "action": "View Results"
+  },
+  "BENCHMARKING_READY": {
+    "title": "Benchmarking Ready",
+    "message": "Benchmarking is available for order #{{order_number}}",
+    "action": "View Benchmarking"
+  },
+  "CONTINUOUS_PLAN_READY": {
+    "title": "Continuous Plan Ready",
+    "message": "Your continuous plan is ready for order #{{order_number}}",
+    "action": "View Plan"
+  },
+  "ROI_RECOMMENDATIONS_READY": {
+    "title": "ROI Recommendations",
+    "message": "ROI recommendations are ready for order #{{order_number}}",
+    "action": "View Recommendations"
+  },
+  "SUBSCRIPTION_UPSELL": {
+    "title": "Subscription Upgrade",
+    "message": "Upgrade your subscription for more benefits on order #{{order_number}}",
+    "action": "View Plans"
+  },
+  "PROFILE_COMPLETED": {
+    "title": "Profile Completed",
+    "message": "Congratulations! Your profile has been completed successfully",
+    "action": "View Profile"
+  },
+  "_common": {
+    "invitation_badge": "Invitation",
+    "invitation_accepted_badge": "Invitation Accepted",
+    "invitation_declined_badge": "Invitation Declined",
+    "invitation_accepted_title": "Invitation Accepted!",
+    "invitation_accepted_message": "You have successfully joined the band.",
+    "invitation_declined_title": "Invitation Declined",
+    "invitation_declined_message": "You have declined the invitation to the band.",
+    "invitation_expired_title": "Invitation Expired",
+    "invitation_expired_message": "This invitation is no longer available.",
+    "accept_invitation": "Accept Invitation",
+    "decline_invitation": "Decline Invitation",
+    "accept": "Accept",
+    "decline": "Decline",
+    "processing": "Processing...",
+    "accepting": "Accepting...",
+    "declining": "Declining...",
+    "view_details": "View Details",
+    "band_info": "Band Information",
+    "band": "Band",
+    "status": "Status",
+    "expires": "Expires",
+    "message": "Message",
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "declined": "Declined",
+    "error_loading_details": "Could not load invitation details"
+  }
+}

@@ -1,0 +1,23 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: altempo_app
+    container_name: frontend
+    environment:
+      - NODE_ENV=production
+    env_file:
+      - .env
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.vite.rule=Host(`altempo.dev`)"
+      - "traefik.http.routers.vite.entrypoints=web"
+    networks:
+      - web
+    expose:
+      - "5173"
+
+networks:
+  web:
+    external: true
